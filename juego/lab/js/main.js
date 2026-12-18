@@ -214,6 +214,10 @@ function panelCriatura() {
   const G = st.G;
   const box = $("#panel-contenido");
   box.replaceChildren();
+  // lleva la criatura del editor a la partida del juego (misma página web o app): el juego la recoge al volver a él
+  box.append(el("button", { class: "boton ancho", title: "Mete esta criatura, como cría, en el tanque que tengas abierto en el juego", onclick: () => {
+    try { localStorage.setItem("acuario-llegada", JSON.stringify({ t: Date.now(), ficha: GN.toFicha(cat, st.G) })); aviso("Enviada. Vuelve al acuario: llegará como cría al tanque que estés viendo.", "info"); }
+    catch (e) { aviso("No se ha podido enviar: " + e.message); } } }, "Llevar a mi acuario"));
   const B = GN.fishBodies(cat);
   const arqs = Object.keys(B).sort();
   const cabezas = Object.keys(B[G.arquetipo] || {}).sort((a, b) => (a !== "roma") - (b !== "roma") || a.localeCompare(b, "es"));

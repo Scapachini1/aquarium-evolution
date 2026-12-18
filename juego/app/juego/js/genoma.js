@@ -3,6 +3,7 @@
 import J, { aviso, contar } from "./estado.js";
 import * as P from "./partida.js";
 import { nacer } from "../../sim/dist/nacimiento.js";
+import * as M from "../../motor/dist/index.js";
 import { el, nombreTanque } from "./ui.js";
 
 const { S, E } = P;
@@ -29,8 +30,20 @@ export async function leerCodigo(txt) {
   return o;
 }
 /** Mete en el tanque que se mira la criatura de un código, como cría recién llegada. */
-export async function traer(txt) {
-  const o = await leerCodigo(txt), tq = E.tanque;
+export async function traer(txt) { return traerDatos(await leerCodigo(txt)); }
+/** Recoge la criatura que el Laboratorio haya dejado para la partida («Llevar a mi acuario»). */
+export async function recogerDelLaboratorio() {
+  let d; try { d = JSON.parse(localStorage.getItem("acuario-llegada") || "null"); } catch { d = null; }
+  if (!d || !d.ficha || !E.p) return;
+  localStorage.removeItem("acuario-llegada");
+  try {
+    const f = { ...d.ficha, tanque: E.tanque };
+    const g = M.fichaAGenoma(f, {});
+    await traerDatos({ nombre: f.nombre || "Criatura del Laboratorio", genoma: g, linaje: [f.id, ...(f.progenitores || [])], lab: true });
+  } catch (e) { aviso("La criatura del Laboratorio no ha entrado: " + e.message, "mal"); }
+}
+async function traerDatos(o) {
+  const tq = E.tanque;
   if (S.libres(E.p, tq) <= 0) throw new Error("El tanque está lleno.");
   const g = JSON.parse(JSON.stringify(o.genoma));
   const vive = S.puedeVivir(g, tq);
@@ -39,6 +52,8 @@ export async function traer(txt) {
   try {
     // llega sin padres aquí: su linaje son las especies de origen que este catálogo ya conoce
     const C = E.p.catalogo.entradas, linaje = [...new Set([...(o.linaje || []), g.origen?.especie])].filter((x) => x && C[x]);
+    // lo creado en el Laboratorio no tiene origen: se apunta a una especie base del tanque, y el catálogo dirá lo que es
+    if (!linaje.length && o.lab) { const b0 = Object.values(C).find((x) => x.tipo === "especie_base" && x.tanque === tq) || Object.values(C).find((x) => x.tipo === "especie_base"); if (b0) linaje.push(b0.id); }
     if (!linaje.length) throw new Error("su especie de origen aún no está en tu catálogo (abre antes su tanque)");
     const origen = { id: null, entrada: linaje[0], especie: linaje[0], linajeEspecies: linaje, rasgos: C[linaje[0]].rasgos || {}, estables: 0, genoma: g, d: S.fenotipoEn(g, tq), tanque: tq, arbol: [null, null], padres: [null, null] };
     const ind = nacer(E.p, tq, g, null, [origen], undefined, [], undefined);

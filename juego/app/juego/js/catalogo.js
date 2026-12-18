@@ -6,7 +6,7 @@ import J, { aviso, contar } from "./estado.js";
 import { ventanaTraer } from "./genoma.js";
 import * as P from "./partida.js";
 import * as M from "../../motor/dist/index.js";
-import { registrarHoja, repintarHoja, cerrarHoja, abrirHoja, hojaAbierta } from "./paneles.js";
+import { registrarHoja, repintarHoja, cerrarHoja, abrirHoja, hojaAbierta, dialogo } from "./paneles.js";
 import { bloqueGenes, tipoDe, abrirFicha } from "./ficha.js";
 import { el, fmtCm, relojDe, nombreTanque, TIPO_TXT } from "./ui.js";
 
@@ -76,7 +76,19 @@ registrarHoja("tanques", (cuerpo) => {
     el("span", { class: "eti" }, "Este tanque"), modos,
     el("label", { class: "casilla" }, esp, "Las criaturas crían solas (1 o 2 veces al día)"),
     el("label", { class: "casilla" }, "Cambios al nacer:", selTasa),
-    el("button", { class: "boton suave", title: "Pega el código de una criatura de otro acuario", onclick: ventanaTraer }, "Traer criatura"));
+    el("button", { class: "boton suave", title: "Pega el código de una criatura de otro acuario", onclick: ventanaTraer }, "Traer criatura"),
+    el("button", { class: "boton suave peligro", title: "Vuelve a dejar este tanque con sus especies base, en parejas", onclick: async () => {
+      const ok = await dialogo({ titulo: `¿Reiniciar ${nombreTanque(E.tanque)}?`, texto: ["Las criaturas que viven ahora en él se van al océano (sus genes quedan guardados y se pueden replicar) y vuelven las especies base, en parejas. El catálogo y el diario no se tocan."],
+        botones: [{ texto: "Cancelar", valor: false, clase: "suave" }, { texto: "Reiniciar tanque", valor: true, clase: "primario" }] });
+      if (!ok) return;
+      const tq = E.tanque, T = E.p.tanques[tq];
+      for (const pid of Object.keys(E.p.puestas || {})) if (E.p.puestas[pid].tanque === tq) { try { S.decidirAhora(E.p, pid); } catch { /* sigue */ } }
+      for (const id of [...T.individuos]) { let r; try { r = S.soltarAlOceano(E.p, id); } catch { r = null; } if (!r || !r.ok) { delete E.p.individuos[id]; T.individuos = T.individuos.filter((x) => x !== id); } }
+      for (const pid of Object.keys(E.p.puestas || {})) if (E.p.puestas[pid].tanque === tq) delete E.p.puestas[pid];
+      const r = S.poblarInicial(E.p, E.banco, tq);
+      if (r && r.ok === false) aviso(r.motivo, "mal"); else contar(`${nombreTanque(tq)} vuelve a empezar con sus especies base.`);
+      hecho(); cerrarHoja();
+    } }, "Reiniciar tanque"));
   cuerpo.append(...(llaves && pr.llaves > 0 ? [llaves, ajustes] : [ajustes, llaves]).filter(Boolean));
   const grupo = (titulo, ids) => [el("h3", { class: "eti seccion" }, titulo), el("div", { class: "tanques" }, ids.map((id) => {
     const d = doc(id), abierto = !!E.p.tanques[id], base = E.banco.porTanque[id] || [], listas = base.filter((x) => !E.banco.sinGenoma.includes(x)).length;

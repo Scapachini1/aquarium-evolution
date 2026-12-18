@@ -305,6 +305,8 @@ function entrada() {
   $("#volver-tanque").addEventListener("click", irATanque);
   // guardar al esconder o cerrar la ventana
   document.addEventListener("visibilitychange", () => { if (document.hidden) P.guardar(true); sonido.ocultar(document.hidden); });
+  // lo que mande el Laboratorio («Llevar a mi acuario») entra al volver a esta ventana, o en el momento si está a la vista
+  import("./genoma.js").then((G) => { const mira = () => { if (!document.hidden) G.recogerDelLaboratorio(); }; window.addEventListener("storage", (e) => { if (e.key === "acuario-llegada") mira(); }); document.addEventListener("visibilitychange", mira); window.addEventListener("focus", mira); mira(); });
   window.addEventListener("pagehide", () => { P.guardar(true); });
   // Electron: al cerrar la ventana, la envoltura espera a que la partida esté escrita en su archivo
   window.acuarioDisco?.alCerrar?.(async () => { await P.guardar(true); });
