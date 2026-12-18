@@ -5,6 +5,17 @@
 // versión web: las texturas van en WebP a media resolución, y todo lo descargado queda guardado para usarlo sin conexión
 (() => { const f = window.fetch.bind(window); window.fetch = (u, o) => { let s = String(u && u.url || u); if (/\/out\/.*\.png(\?|$)/.test(new URL(s, document.baseURI).pathname)) s = new URL(s, document.baseURI).href.replace(/\.png(\?.*)?$/, ".webp"); else return f(u, o); return f(s, o); };
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(new URL("../../sw.js", location.href)).catch(() => {});
+  // descarga completa para usar sin conexión: se baja todo una vez (lo guarda el service worker) y lo va contando
+  addEventListener("load", async () => { try {
+    if (!("serviceWorker" in navigator) || location.protocol !== "https:") return;
+    const raiz = new URL("../../", location.href), L = await (await f(new URL("archivos.json", raiz), { cache: "no-store" })).json();
+    if (localStorage.getItem("aquarium-descargado") === L.v) return;
+    await navigator.serviceWorker.ready; for (let i = 0; i < 50 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 200));
+    const c = document.createElement("div"); c.style.cssText = "position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:99;background:rgba(6,20,26,.85);color:#bfe;border:1px solid #2a525b;border-radius:999px;padding:6px 14px;font:12px system-ui"; document.body.append(c);
+    let n = 0, mal = 0, k = 0; const uno = async () => { while (k < L.archivos.length) { const a = L.archivos[k++]; try { const r = await f(new URL(a, raiz)); if (!r.ok) mal++; else await r.arrayBuffer(); } catch { mal++; } c.textContent = "Guardando para usar sin conexión: " + (++n) + " de " + L.archivos.length; } };
+    await Promise.all([uno(), uno(), uno(), uno(), uno(), uno()]);
+    if (!mal) { localStorage.setItem("aquarium-descargado", L.v); c.textContent = "Listo para usar sin conexión ✓"; setTimeout(() => c.remove(), 6000); } else c.textContent = "Faltan " + mal + " archivos por guardar: recarga con conexión";
+  } catch (e) {} });
   for (const [rel, arch] of [["manifest", "manifest.webmanifest"], ["apple-touch-icon", "icono.png"]]) { const l = document.createElement("link"); l.rel = rel; l.href = new URL("../../" + arch, location.href).href; document.head.append(l); } })();
 </script>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
