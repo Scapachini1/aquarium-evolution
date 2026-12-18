@@ -299,7 +299,7 @@ function entrada() {
     else if (k >= "1" && k <= "9" && P.VELOCIDADES[+k - 1]) ponVelocidad(P.VELOCIDADES[+k - 1]);
     else if (k === "m") alternarSonido();
   });
-  for (const b of $("#muelle").querySelectorAll("button")) b.addEventListener("click", () => (b.dataset.abre === "oceano" ? irAOceano() : b.dataset.abre === "laboratorio" ? window.open(new URL("../../lab/index.html", location.href), "laboratorio") : abrirHoja(b.dataset.abre)));
+  for (const b of $("#muelle").querySelectorAll("button")) b.addEventListener("click", () => (b.dataset.abre === "oceano" ? irAOceano() : b.dataset.abre === "laboratorio" ? (matchMedia("(pointer: coarse)").matches ? (P.guardar(true), location.assign(new URL("../../lab/index.html", location.href))) : window.open(new URL("../../lab/index.html", location.href), "laboratorio")) : abrirHoja(b.dataset.abre)));
   $("#rotulo-tanque").addEventListener("click", () => abrirHoja("tanques"));
   $("#aviso-llave").addEventListener("click", () => abrirHoja("tanques"));
   $("#volver-tanque").addEventListener("click", irATanque);

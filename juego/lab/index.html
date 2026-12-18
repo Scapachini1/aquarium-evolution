@@ -32,6 +32,8 @@
     <span class="titulo">Laboratorio</span>
     <span class="sub">acuario · editor de criaturas</span>
   </div>
+  <a id="volver-acuario" href="../app/juego/index.html" onclick="if (window.opener && !window.opener.closed) { window.close(); return false; }"
+     style="position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom, 0px));z-index:1000;background:#0e3a44;color:#dff;border:1px solid #3f8b96;border-radius:999px;padding:10px 16px;font:600 14px system-ui;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.45)">← Volver al acuario</a>
   <nav id="vistas">
     <button data-vista="criatura" class="activa">Criatura</button>
     <button data-vista="galeria">Galería</button>
