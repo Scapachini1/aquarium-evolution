@@ -12,7 +12,7 @@
     if (localStorage.getItem("aquarium-descargado") === L.v) return;
     await navigator.serviceWorker.ready; for (let i = 0; i < 50 && !navigator.serviceWorker.controller; i++) await new Promise((r) => setTimeout(r, 200));
     const c = document.createElement("div"); c.style.cssText = "position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:99;background:rgba(6,20,26,.85);color:#bfe;border:1px solid #2a525b;border-radius:999px;padding:6px 14px;font:12px system-ui"; document.body.append(c);
-    let n = 0, mal = 0, k = 0; const uno = async () => { while (k < L.archivos.length) { const a = L.archivos[k++]; try { const r = await f(new URL(a, raiz)); if (!r.ok) mal++; else await r.arrayBuffer(); } catch { mal++; } c.textContent = "Guardando para usar sin conexión: " + (++n) + " de " + L.archivos.length; } };
+    let n = 0, mal = 0, k = 0; const uno = async () => { while (k < L.archivos.length) { const a = L.archivos[k++]; let ok = false; for (let v = 0; v < 3 && !ok; v++) { try { const r = await f(new URL(a, raiz)); if (r.ok) { await r.arrayBuffer(); ok = true; } } catch { /* reintenta */ } if (!ok) await new Promise((r) => setTimeout(r, 600)); } if (!ok) mal++; c.textContent = "Guardando para usar sin conexión: " + (++n) + " de " + L.archivos.length; } };
     await Promise.all([uno(), uno(), uno(), uno(), uno(), uno()]);
     if (!mal) { localStorage.setItem("aquarium-descargado", L.v); c.textContent = "Listo para usar sin conexión ✓"; setTimeout(() => c.remove(), 6000); } else c.textContent = "Faltan " + mal + " archivos por guardar: recarga con conexión";
   } catch (e) {} });
