@@ -1,0 +1,1301 @@
+{
+ "_aviso": "EJEMPLO TRABAJADO A MANO (tanque 1 y familia del tetra velo dorado). La vista Catálogo ya no lee este archivo: lo lee lab/demo/generar_partida.py, que lo copia dentro de lab/demo/partida_demo.json junto con los demás tanques. DATOS DE EJEMPLO. El juego aún no existe: eclosiones, fechas, linaje, alelos, portadoras, latentes, mutaciones, notas y pistas son inventados para probar la maqueta del Catálogo. Lo único real es el aspecto de cada criatura, que sale de su ficha (kit/especies o lab/demo/familia_tvd.json). Las criaturas que no son especie base no traen tipo ni madre: los calcula la maqueta con la regla de rasgos clave (kit/CATALOGO.md). Modelo documentado en kit/CATALOGO.md.",
+ "version": 1,
+ "hoy": "2026-05-10",
+ "fichas_extra": [
+  "demo/familia_tvd.json"
+ ],
+ "tanques": {
+  "1": {
+   "nombre": "Comunitario tropical",
+   "especies_base": [
+    "neon_tetra_paracheirodon",
+    "guppy",
+    "platy",
+    "cola_de_espada",
+    "coridora_bronce",
+    "ramirezi",
+    "betta_splendens",
+    "pez_cebra",
+    "barbo_cereza",
+    "gurami_perla",
+    "ancistrus",
+    "kuhli",
+    "caracol_manzana",
+    "gamba_amano"
+   ]
+  }
+ },
+ "planos": {
+  "pez": {
+   "latentes": {
+    "7": "0",
+    "8": "0",
+    "9": "0",
+    "29": "ninguna",
+    "35": "ninguno",
+    "39": "ninguno"
+   }
+  }
+ },
+ "criaturas": [
+  {
+   "id": "neon_tetra_paracheirodon",
+   "ficha": "neon_tetra_paracheirodon",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 3,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 112,
+    "vivas": 9,
+    "oceano": 103
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 5,
+   "notas": "Banco apretado a media agua; de noche la franja azul se apaga. Las crías salen transparentes y a los dos días ya llevan la franja.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Sin franja?"
+    }
+   ],
+   "genoma": {
+    "46": [
+     "normal",
+     "albino"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    46,
+    47,
+    41,
+    33
+   ]
+  },
+  {
+   "id": "neon_tetra_paracheirodon~albina",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Neón albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 1,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-30",
+   "generacion_max": 4,
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "neon_tetra_paracheirodon~melanica",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Neón melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-11",
+   "generacion_max": 5,
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "neon_tetra_paracheirodon~velo",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "cola": "cola_velo",
+    "cola_largo": 1.2
+   },
+   "nombre": "Neón de velo",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 3,
+   "genoma": {
+    "20": [
+     "velo",
+     "velo"
+    ]
+   },
+   "nota": "Cola de velo del betta. 3 eclosiones."
+  },
+  {
+   "id": "guppy",
+   "ficha": "guppy",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 4,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 86,
+    "vivas": 6,
+    "oceano": 80
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 7,
+   "notas": "Los machos se pasan el día desplegando la cola delante de las hembras. Crías vivas: no hay que hacer nada.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Metálico?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Con dálmata?"
+    }
+   ]
+  },
+  {
+   "id": "guppy~albina",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Guppy albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 1,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-03-02",
+   "generacion_max": 5,
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "guppy~delta",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_delta"
+   },
+   "nombre": "Guppy delta",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 2,
+    "oceano": 7
+   },
+   "primera_eclosion": "2026-02-26",
+   "generacion_max": 6,
+   "nota": "Cola en delta. 9 eclosiones."
+  },
+  {
+   "id": "guppy~lira",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_lira"
+   },
+   "nombre": "Guppy lira",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 0,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-03-21",
+   "generacion_max": 6,
+   "nota": "Cola de lira. 4 eclosiones."
+  },
+  {
+   "id": "guppy~melanica",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Guppy melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 7,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "guppy~xantica",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Guppy xántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-20",
+   "generacion_max": 7,
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "guppy~espada",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_espada"
+   },
+   "nombre": "Guppy espada",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-06",
+   "generacion_max": 7,
+   "nota": "Cola de espada. 1 eclosión."
+  },
+  {
+   "id": "platy",
+   "ficha": "platy",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 5,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 54,
+    "vivas": 5,
+    "oceano": 49
+   },
+   "primera_eclosion": "2026-02-15",
+   "generacion_max": 5,
+   "notas": "Tranquilo, siempre picoteando las hojas.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Mickey?"
+    },
+    {
+     "hueco": true,
+     "gen": 20,
+     "pista": "¿Con velo?"
+    }
+   ]
+  },
+  {
+   "id": "platy~albina",
+   "base": "platy",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Platy albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 4,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "cola_de_espada",
+   "ficha": "cola_de_espada",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 6,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 33,
+    "vivas": 3,
+    "oceano": 30
+   },
+   "primera_eclosion": "2026-02-18",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Con bandas?"
+    }
+   ]
+  },
+  {
+   "id": "coridora_bronce",
+   "ficha": "coridora_bronce",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 7,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 27,
+    "vivas": 6,
+    "oceano": 21
+   },
+   "primera_eclosion": "2026-02-20",
+   "generacion_max": 3,
+   "notas": "Van en grupo removiendo la arena con los barbillones. De vez en cuando sube una a respirar.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Melánica?"
+    }
+   ]
+  },
+  {
+   "id": "coridora_bronce~albina",
+   "base": "coridora_bronce",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Coridora albina",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-14",
+   "generacion_max": 3,
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "ramirezi",
+   "ficha": "ramirezi",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 8,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 12,
+    "vivas": 2,
+    "oceano": 10
+   },
+   "primera_eclosion": "2026-03-04",
+   "generacion_max": 2,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorado?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Más azul?"
+    }
+   ]
+  },
+  {
+   "id": "betta_splendens",
+   "ficha": "betta_splendens",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 9,
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 41,
+    "vivas": 3,
+    "oceano": 38
+   },
+   "primera_eclosion": "2026-02-16",
+   "generacion_max": 4,
+   "notas": "Un solo macho por tanque o hay pelea. Hace nidos de burbujas bajo las hojas flotantes y respira aire de la superficie.",
+   "genoma": {
+    "19": [
+     "laberinto",
+     "branquias"
+    ],
+    "45": [
+     "mate",
+     "metálico oro"
+    ],
+    "88": [
+     "nido de burbujas",
+     "nido de burbujas"
+    ]
+   },
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Koi?"
+    },
+    {
+     "hueco": true,
+     "gen": 20,
+     "pista": "¿Cola doble?"
+    }
+   ],
+   "destacados": [
+    20,
+    22,
+    45,
+    47,
+    41,
+    19
+   ]
+  },
+  {
+   "id": "betta_splendens~plakat",
+   "base": "betta_splendens",
+   "deriva": {
+    "cola": "cola_plakat",
+    "cola_largo": 0.9
+   },
+   "nombre": "Betta plakat",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-03-08",
+   "generacion_max": 3,
+   "nota": "Cola corta. 6 eclosiones."
+  },
+  {
+   "id": "betta_splendens~media_luna",
+   "base": "betta_splendens",
+   "deriva": {
+    "cola": "cola_media_luna"
+   },
+   "nombre": "Betta media luna",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-25",
+   "generacion_max": 4,
+   "nota": "Cola en media luna. 3 eclosiones."
+  },
+  {
+   "id": "betta_splendens~melanica",
+   "base": "betta_splendens",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Betta melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-09",
+   "generacion_max": 4,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "betta_splendens~axantica",
+   "base": "betta_splendens",
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Betta axántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 4,
+   "nota": "Sin rojo. 1 eclosión."
+  },
+  {
+   "id": "pez_cebra",
+   "ficha": "pez_cebra",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 10,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 48,
+    "vivas": 7,
+    "oceano": 41
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 6,
+   "notas": "No para quieto. Pone muchísimos huevos y se los come si no hay plantas.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Leopardo?"
+    }
+   ]
+  },
+  {
+   "id": "pez_cebra~velo",
+   "base": "pez_cebra",
+   "deriva": {
+    "cola": "cola_velo",
+    "fin_scale": 1.4
+   },
+   "nombre": "Cebra de velo",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 5,
+   "nota": "Aletas largas. 5 eclosiones."
+  },
+  {
+   "id": "pez_cebra~leucistica",
+   "base": "pez_cebra",
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Cebra leucística",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-23",
+   "generacion_max": 6,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "barbo_cereza",
+   "ficha": "barbo_cereza",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 11,
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 20,
+    "vivas": 4,
+    "oceano": 16
+   },
+   "primera_eclosion": "2026-02-22",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    }
+   ]
+  },
+  {
+   "id": "gurami_perla",
+   "ficha": "gurami_perla",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 12,
+   "descubierta": false,
+   "pista": "Especie base del tanque"
+  },
+  {
+   "id": "ancistrus",
+   "ficha": "ancistrus",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 13,
+   "descubierta": false,
+   "pista": "Se la ha visto en el tanque 2"
+  },
+  {
+   "id": "kuhli",
+   "ficha": "kuhli",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 14,
+   "descubierta": false,
+   "pista": "Pista: solo sale de noche; crúzala de noche"
+  },
+  {
+   "id": "caracol_manzana",
+   "ficha": "caracol_manzana",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 15,
+   "descubierta": false,
+   "pista": "Llega escondido entre las plantas nuevas"
+  },
+  {
+   "id": "gamba_amano",
+   "ficha": "gamba_amano",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "numero": 16,
+   "descubierta": false,
+   "pista": "Especie base del tanque"
+  },
+  {
+   "id": "tvd",
+   "ficha": "tvd",
+   "tipo": "cria",
+   "tanque": "1",
+   "numero": 142,
+   "nombre": "Tetra velo dorado",
+   "cientifico": "Paracheirodon velifera",
+   "descubierta": true,
+   "estrella": true,
+   "reconocida": {
+    "generacion": 5,
+    "fecha": "2026-04-21"
+   },
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 4,
+    "oceano": 33
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 6,
+   "progenitores": [
+    "neon_tetra_paracheirodon",
+    "betta_splendens"
+   ],
+   "linaje": "tvd",
+   "notas": "La franja azul viene del neón; el velo, del betta, pero se escondió una generación: los híbridos nacieron con cola horquillada y lo trajeron de vuelta al cruzarlos entre sí. El brillo dorado salió de dos portadoras del betta.",
+   "rasgos": [
+    "respira aire",
+    "cardumen",
+    "nido de burbujas",
+    "metálico oro"
+   ],
+   "origen_cromosomas": [
+    "neón",
+    "neón",
+    "betta",
+    "neón",
+    "mezcla",
+    "mezcla",
+    "betta",
+    "neón",
+    "betta"
+   ],
+   "genoma": {
+    "19": [
+     "branquias",
+     "laberinto"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "22": [
+     "vela",
+     "vela"
+    ],
+    "41": [
+     "36°",
+     "40°"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ],
+    "46": [
+     "normal",
+     "albino"
+    ],
+    "47": [
+     "rayas horizontales",
+     "rayas horizontales"
+    ],
+    "67": [
+     "cardumen",
+     "cardumen"
+    ],
+    "88": [
+     "nido de burbujas",
+     "huevos dispersos"
+    ],
+    "95": [
+     "respirar aire",
+     "ninguna"
+    ]
+   },
+   "mutaciones": [
+    {
+     "gen": 47,
+     "generacion": "G3",
+     "nota": "franja lateral → rayas horizontales en una copia; fijada en las dos en G5"
+    }
+   ],
+   "destacados": [
+    20,
+    22,
+    45,
+    46,
+    47,
+    41
+   ],
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    },
+    {
+     "hueco": true,
+     "gen": 51,
+     "pista": "¿Con luz propia?"
+    }
+   ],
+   "generaciones_estables": 4,
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 12,
+    "probabilidad": "1 de 16 (velo y vela dobles al cruzar dos híbridos)"
+   }
+  },
+  {
+   "id": "tvd_albina",
+   "ficha": "tvd_albina",
+   "nombre": "Tetra velo dorado albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-05-03",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "notas": "Ojos rojos; la franja se queda en un rosa pálido.",
+   "nota": "Recesiva: dos portadoras. 3 eclosiones."
+  },
+  {
+   "id": "tvd_melanica",
+   "ficha": "tvd_melanica",
+   "nombre": "Tetra velo dorado melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-04",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "tvd_axantica",
+   "ficha": "tvd_axantica",
+   "nombre": "Tetra velo dorado axántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Sin amarillo. 1 eclosión."
+  },
+  {
+   "id": "tvd_abanico",
+   "ficha": "tvd_abanico",
+   "tipo": "cria",
+   "tanque": "1",
+   "nombre": "Tetra velo dorado cola en abanico",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-04-30",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "guppy"
+   ],
+   "notas": "Salió de cruzar un tetra velo dorado con un guppy y volver a cruzar las crías con tetras: queda todo igual salvo la cola, en abanico.",
+   "genoma": {
+    "20": [
+     "abanico",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Retrocruce con un guppy. 6 eclosiones."
+  },
+  {
+   "id": "tvd_kohaku",
+   "ficha": "tvd_kohaku",
+   "tipo": "cria",
+   "tanque": "1",
+   "nombre": "Tetra velo dorado kohaku",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 2,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-03",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "linaje": "tvd",
+   "notas": "Manchas rojas sobre blanco encima de las rayas, como un koi en pequeño. Solo cambia el patrón: es variante, no especie.",
+   "genoma": {
+    "47": [
+     "kohaku",
+     "rayas horizontales"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "mutaciones": [
+    {
+     "gen": 47,
+     "generacion": "G6",
+     "nota": "rayas horizontales → kohaku en una copia (codominante: se ven las dos)"
+    }
+   ],
+   "nota": "Mutación del patrón. 2 eclosiones."
+  },
+  {
+   "id": "tvd_g1",
+   "ficha": "tvd_g1",
+   "nombre": "Híbrido neón-betta",
+   "tipo": "individuo",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 0,
+    "oceano": 8
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 1,
+   "progenitores": [
+    "neon_tetra_paracheirodon",
+    "betta_splendens"
+   ],
+   "linaje": "tvd",
+   "notas": "Cola horquillada y dorsal simple: el velo y la vela del betta no se ven, pero los lleva. De ocho crías se quedaron dos.",
+   "genoma": {
+    "20": [
+     "horquillada",
+     "velo"
+    ],
+    "22": [
+     "simple",
+     "vela"
+    ],
+    "45": [
+     "mate",
+     "metálico oro"
+    ],
+    "46": [
+     "normal",
+     "albino"
+    ],
+    "47": [
+     "franja lateral",
+     "ombré"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    45,
+    46,
+    47,
+    41
+   ],
+   "origen_cromosomas": [
+    "neón",
+    "neón",
+    "mezcla",
+    "neón",
+    "mezcla",
+    "mezcla",
+    "betta",
+    "neón",
+    "betta"
+   ]
+  },
+  {
+   "id": "tvd_g2",
+   "ficha": "tvd_g2",
+   "nombre": "Primer velo dorado",
+   "tipo": "individuo",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 0,
+    "oceano": 9
+   },
+   "primera_eclosion": "2026-03-26",
+   "generacion_max": 2,
+   "progenitores": [
+    "tvd_g1",
+    "tvd_g1"
+   ],
+   "linaje": "tvd",
+   "notas": "Al cruzar los dos híbridos, 2 de 9 crías sacaron velo y vela (los dos recesivos dobles) y una de ellas, además, el dorado metálico.",
+   "genoma": {
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "22": [
+     "vela",
+     "vela"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ],
+    "47": [
+     "franja lateral",
+     "ombré"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    45,
+    47
+   ]
+  }
+ ],
+ "huecos_especies_nuevas": [
+  {
+   "tanque": "1",
+   "pista": "Necesita dos cambios de rasgo clave a la vez"
+  },
+  {
+   "tanque": "1",
+   "pista": "Faltan 2 generaciones estables"
+  }
+ ],
+ "linajes": {
+  "tvd": {
+   "titulo": "Linaje del tetra velo dorado",
+   "chips": [
+    "6 generaciones",
+    "37 eclosiones",
+    "3 especies base en el árbol",
+    "2 mutaciones"
+   ],
+   "columnas": [
+    {
+     "g": "G0",
+     "sub": "especies base",
+     "nodos": [
+      {
+       "id": "neon_tetra_paracheirodon",
+       "sub": "Tanque 1 · portador de albino"
+      },
+      {
+       "id": "betta_splendens",
+       "sub": "Tanque 1 · portador de metálico oro"
+      }
+     ]
+    },
+    {
+     "paso": "cruce forzado"
+    },
+    {
+     "g": "G1",
+     "sub": "8 crías, 2 elegidas",
+     "nodos": [
+      {
+       "id": "tvd_g1",
+       "sub": "Cola horquillada; portador de velo"
+      }
+     ]
+    },
+    {
+     "paso": "G1 × G1"
+    },
+    {
+     "g": "G2",
+     "sub": "vuelve el velo, 1 de 4",
+     "nodos": [
+      {
+       "id": "tvd_g2",
+       "sub": "Velo, vela y metálico oro"
+      }
+     ]
+    },
+    {
+     "paso": "mutación del patrón"
+    },
+    {
+     "g": "G3-G5",
+     "sub": "se mantiene estable",
+     "nodos": [
+      {
+       "id": "tvd",
+       "sub": "Especie nueva",
+       "marca": "reconocida en G5"
+      }
+     ]
+    },
+    {
+     "paso": "recesivos, retrocruce y mutación"
+    },
+    {
+     "g": "G6",
+     "sub": "variantes",
+     "nodos": [
+      {
+       "id": "tvd_albina",
+       "sub": "Dos portadoras de albino"
+      },
+      {
+       "id": "tvd_abanico",
+       "sub": "Retrocruce con un guppy"
+      },
+      {
+       "id": "tvd_kohaku",
+       "sub": "Mutación del patrón"
+      }
+     ]
+    }
+   ],
+   "registro": [
+    {
+     "fecha": "2026-03-12",
+     "g": "G1",
+     "tipo": "normal",
+     "texto": "Primera eclosión del cruce Neón × Betta: cola horquillada, portadores de velo."
+    },
+    {
+     "fecha": "2026-03-26",
+     "g": "G2",
+     "tipo": "portadora",
+     "texto": "Al cruzar dos híbridos vuelve el velo en 1 de cada 4 crías; aflora el metálico oro."
+    },
+    {
+     "fecha": "2026-04-02",
+     "g": "G3",
+     "tipo": "mutacion",
+     "texto": "Mutación del patrón: franja lateral → rayas horizontales."
+    },
+    {
+     "fecha": "2026-04-21",
+     "g": "G5",
+     "tipo": "portadora",
+     "texto": "Tres generaciones estables, a dos o más rasgos clave de cualquier especie: especie nueva."
+    },
+    {
+     "fecha": "2026-04-30",
+     "g": "G6",
+     "tipo": "normal",
+     "texto": "Retrocruce con un guppy: cola en abanico (variante, un solo rasgo clave)."
+    },
+    {
+     "fecha": "2026-05-03",
+     "g": "G6",
+     "tipo": "mutacion",
+     "texto": "Primera albina, de dos portadoras. Mutación del patrón: kohaku."
+    }
+   ],
+   "oceano": 33
+  }
+ },
+ "rasgos_clave": {
+  "_nota": "Regla de clasificación (kit/CATALOGO.md). Por decisión del dueño se añaden 2, 16, 22 y 36 a los del documento.",
+  "genes": [
+   1,
+   2,
+   4,
+   5,
+   16,
+   20,
+   22,
+   36,
+   41,
+   47
+  ],
+  "evolutivos": [
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "tamano_factor": 1.5,
+  "banda_proporcion": 0.2,
+  "banda_tono": 60,
+  "minimo_especie": 2,
+  "generaciones": 3
+ }
+}

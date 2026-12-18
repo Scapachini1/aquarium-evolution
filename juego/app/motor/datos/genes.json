@@ -1,0 +1,4341 @@
+{
+ "aviso": "Generado por herramientas/generar_datos.mjs. No editar a mano.",
+ "fuentes": {
+  "documento": "acuario.md",
+  "kit": [
+   "COLOR_GENOMA.md",
+   "COLOR_GENOMA_2.md",
+   "FORMA_PLANOS.md",
+   "ALELOS_NUEVOS.md"
+  ],
+  "catalogo": "out/catalogo.json",
+  "lab": "lab/js/catalogo.js (ARQ)",
+  "propuestos": [
+   {
+    "gen": 25,
+    "alelo": "patas",
+    "partes": "Aletas con radios (22–26 y 28), como el resto del gen 25: ✓ en VP, ~ en VT y MO, ✦ en los demás. No hace falta fila nueva",
+    "piezas": "17 variantes de la ranura pata_tras: las patas traseras de anfibios (8), mamíferos con patas (6), reptiles (2) y galápagos (1)",
+    "motivo": "El gen 24 ya tiene «patas» para las delanteras; el 25 no tiene nada que describa una pata trasera con dedos. Ya lo pedía FORMA_PLANOS.md, sección c"
+   }
+  ]
+ },
+ "cromosomas": [
+  {
+   "n": 1,
+   "nombre": "plano"
+  },
+  {
+   "n": 2,
+   "nombre": "cabeza"
+  },
+  {
+   "n": 3,
+   "nombre": "aletas y extremidades"
+  },
+  {
+   "n": 4,
+   "nombre": "cubierta"
+  },
+  {
+   "n": 5,
+   "nombre": "color"
+  },
+  {
+   "n": 6,
+   "nombre": "patrón"
+  },
+  {
+   "n": 7,
+   "nombre": "rasgos"
+  },
+  {
+   "n": 8,
+   "nombre": "comportamiento"
+  },
+  {
+   "n": 9,
+   "nombre": "fisiología"
+  }
+ ],
+ "genes": [
+  {
+   "n": 1,
+   "nombre": "Plano corporal",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria; solo entre planos cuyo cruce permite el tanque"
+   },
+   "alelos": [
+    {
+     "nombre": "pez",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "tiburón",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "raya",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "quimera",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "anguila",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "pez plano",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "singnátido",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "lofiforme",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "tetraodontiforme",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "pez luna",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "sarcopterigio",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "agnato",
+     "grupo": "VP"
+    },
+    {
+     "nombre": "reptil",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "cocodrilo",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "tortuga",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "serpiente marina",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "anfibio",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "mamífero",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "nutria",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "pinnípedo",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "sirenio",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "cetáceo",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "ave buceadora",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "ave zancuda",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "ave limícola",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "pato",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "gaviota",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "ave pescadora",
+     "grupo": "VT"
+    },
+    {
+     "nombre": "crustáceo",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "cangrejo herradura",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "estomatópodo",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "isópodo",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "copépodo",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "pantópodo",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "insecto acuático",
+     "grupo": "AR"
+    },
+    {
+     "nombre": "cefalópodo",
+     "grupo": "MO"
+    },
+    {
+     "nombre": "molusco con concha",
+     "grupo": "MO"
+    },
+    {
+     "nombre": "nudibranquio",
+     "grupo": "MO"
+    },
+    {
+     "nombre": "quitón",
+     "grupo": "MO"
+    },
+    {
+     "nombre": "liebre de mar",
+     "grupo": "MO"
+    },
+    {
+     "nombre": "gusano marino",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "quetognato",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "braquiópodo",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "briozoo",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "tardígrado",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "rotífero",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "placozoo",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "sanguijuela",
+     "grupo": "GU"
+    },
+    {
+     "nombre": "estrella",
+     "grupo": "EQ"
+    },
+    {
+     "nombre": "erizo",
+     "grupo": "EQ"
+    },
+    {
+     "nombre": "pepino de mar",
+     "grupo": "EQ"
+    },
+    {
+     "nombre": "ofiura",
+     "grupo": "EQ"
+    },
+    {
+     "nombre": "crinoideo",
+     "grupo": "EQ"
+    },
+    {
+     "nombre": "medusa",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "coral",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "anémona",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "esponja",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "ctenóforo",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "sifonóforo",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "hidra",
+     "grupo": "CN"
+    },
+    {
+     "nombre": "salpa",
+     "grupo": "TU"
+    },
+    {
+     "nombre": "ascidia",
+     "grupo": "TU"
+    },
+    {
+     "nombre": "larváceo",
+     "grupo": "TU"
+    },
+    {
+     "nombre": "microorganismo",
+     "grupo": "MI"
+    },
+    {
+     "nombre": "trilobite",
+     "grupo": "AR",
+     "extinto": true
+    },
+    {
+     "nombre": "euriptérido",
+     "grupo": "AR",
+     "extinto": true
+    },
+    {
+     "nombre": "anomalocaris",
+     "grupo": "AR",
+     "extinto": true
+    },
+    {
+     "nombre": "placodermo",
+     "grupo": "VP",
+     "extinto": true
+    },
+    {
+     "nombre": "ostracodermo",
+     "grupo": "VP",
+     "extinto": true
+    },
+    {
+     "nombre": "Helicoprion",
+     "grupo": "VP",
+     "extinto": true
+    },
+    {
+     "nombre": "Tiktaalik",
+     "grupo": "VP",
+     "extinto": true
+    },
+    {
+     "nombre": "ictiosaurio",
+     "grupo": "VT",
+     "extinto": true
+    },
+    {
+     "nombre": "plesiosaurio",
+     "grupo": "VT",
+     "extinto": true
+    },
+    {
+     "nombre": "mosasaurio",
+     "grupo": "VT",
+     "extinto": true
+    },
+    {
+     "nombre": "amonites",
+     "grupo": "MO",
+     "extinto": true
+    },
+    {
+     "nombre": "dragón marino",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "hidra multicabeza",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "golem de coral",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "ser de cristal",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "criatura-burbuja",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "biomecánico",
+     "grupo": "✦",
+     "fantasia": true
+    },
+    {
+     "nombre": "espectro gelatinoso",
+     "grupo": "✦",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "todos los de la sección Planos corporales, en el orden de sus grupos (VP, VT, AR, MO, GU, EQ, CN, TU, MI), más extintos y ✦ (ambos solo en tanques de fantasía)",
+   "tasaMutacion": 0.001,
+   "tieneFantasia": true
+  },
+  {
+   "n": 2,
+   "nombre": "Tamaño adulto",
+   "crom": 1,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "1 µm a 40 m, en escala logarítmica",
+   "textoAlelos": "1 µm a 40 m, en escala logarítmica"
+  },
+  {
+   "n": 3,
+   "nombre": "Simetría",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "bilateral"
+    ],
+    "texto": "Domina bilateral"
+   },
+   "alelos": [
+    {
+     "nombre": "bilateral"
+    },
+    {
+     "nombre": "asimétrica"
+    },
+    {
+     "nombre": "espiral derecha"
+    },
+    {
+     "nombre": "espiral izquierda"
+    },
+    {
+     "nombre": "birradial"
+    },
+    {
+     "nombre": "radial"
+    },
+    {
+     "nombre": "pentarradial"
+    },
+    {
+     "nombre": "fractal",
+     "fantasia": true
+    },
+    {
+     "nombre": "caleidoscópica",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "bilateral, asimétrica, espiral derecha, espiral izquierda, birradial, radial, pentarradial, ✦ fractal, ✦ caleidoscópica",
+   "tieneFantasia": true
+  },
+  {
+   "n": 4,
+   "nombre": "Alargamiento",
+   "crom": 1,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de globoso a serpentiforme",
+   "textoAlelos": "de globoso a serpentiforme"
+  },
+  {
+   "n": 5,
+   "nombre": "Compresión",
+   "crom": 1,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de aplanado por arriba (raya) a aplanado por los lados (disco)",
+   "textoAlelos": "de aplanado por arriba (raya) a aplanado por los lados (disco)"
+  },
+  {
+   "n": 6,
+   "nombre": "Tamaño de cabeza",
+   "crom": 1,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de cabeza pequeña a cabezona",
+   "textoAlelos": "de cabeza pequeña a cabezona"
+  },
+  {
+   "n": 7,
+   "nombre": "Segmentos",
+   "crom": 1,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "0 a 40",
+   "textoAlelos": "0 a 40"
+  },
+  {
+   "n": 8,
+   "nombre": "Pares de patas",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "0"
+    },
+    {
+     "nombre": "2"
+    },
+    {
+     "nombre": "3"
+    },
+    {
+     "nombre": "4"
+    },
+    {
+     "nombre": "5"
+    },
+    {
+     "nombre": "8"
+    },
+    {
+     "nombre": "muchos"
+    }
+   ],
+   "textoAlelos": "0, 2, 3, 4, 5, 8, muchos"
+  },
+  {
+   "n": 9,
+   "nombre": "Brazos",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "0"
+    },
+    {
+     "nombre": "5"
+    },
+    {
+     "nombre": "8"
+    },
+    {
+     "nombre": "10"
+    },
+    {
+     "nombre": "muchos"
+    }
+   ],
+   "textoAlelos": "0, 5, 8, 10, muchos"
+  },
+  {
+   "n": 10,
+   "nombre": "Material corporal",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria"
+   },
+   "alelos": [
+    {
+     "nombre": "gelatinoso"
+    },
+    {
+     "nombre": "blando"
+    },
+    {
+     "nombre": "cartílago"
+    },
+    {
+     "nombre": "hueso"
+    },
+    {
+     "nombre": "calcáreo"
+    },
+    {
+     "nombre": "quitina"
+    },
+    {
+     "nombre": "sílice"
+    },
+    {
+     "nombre": "cristal",
+     "fantasia": true
+    },
+    {
+     "nombre": "metal",
+     "fantasia": true
+    },
+    {
+     "nombre": "humo",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "gelatinoso, blando, cartílago, hueso, calcáreo, quitina, sílice, ✦ cristal, ✦ metal, ✦ humo",
+   "tieneFantasia": true
+  },
+  {
+   "n": 11,
+   "nombre": "Forma de cabeza",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "puntiaguda",
+     "roma"
+    ],
+    "texto": "Dominan puntiaguda y roma"
+   },
+   "alelos": [
+    {
+     "nombre": "puntiaguda"
+    },
+    {
+     "nombre": "roma"
+    },
+    {
+     "nombre": "abultada"
+    },
+    {
+     "nombre": "bulbosa"
+    },
+    {
+     "nombre": "melón"
+    },
+    {
+     "nombre": "plana"
+    },
+    {
+     "nombre": "martillo"
+    },
+    {
+     "nombre": "acorazada"
+    },
+    {
+     "nombre": "cúpula transparente"
+    }
+   ],
+   "textoAlelos": "puntiaguda, roma, abultada, bulbosa, melón, plana, martillo, acorazada, cúpula transparente"
+  },
+  {
+   "n": 12,
+   "nombre": "Hocico",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "pico de loro"
+    },
+    {
+     "nombre": "pico largo"
+    },
+    {
+     "nombre": "pipeta"
+    },
+    {
+     "nombre": "trompa"
+    },
+    {
+     "nombre": "pala"
+    },
+    {
+     "nombre": "espada"
+    },
+    {
+     "nombre": "sierra"
+    },
+    {
+     "nombre": "cuerno"
+    }
+   ],
+   "textoAlelos": "normal, pico de loro, pico largo, pipeta, trompa, pala, espada, sierra, cuerno"
+  },
+  {
+   "n": 13,
+   "nombre": "Posición de la boca",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "superior"
+    },
+    {
+     "nombre": "terminal"
+    },
+    {
+     "nombre": "inferior"
+    }
+   ],
+   "textoAlelos": "superior, terminal, inferior"
+  },
+  {
+   "n": 14,
+   "nombre": "Tipo de boca",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "labios gruesos"
+    },
+    {
+     "nombre": "protráctil"
+    },
+    {
+     "nombre": "proyectable"
+    },
+    {
+     "nombre": "desencajable"
+    },
+    {
+     "nombre": "saco pelícano"
+    },
+    {
+     "nombre": "faríngea doble",
+     "bloqueado": true
+    },
+    {
+     "nombre": "ventosa"
+    },
+    {
+     "nombre": "filtro de barbas"
+    },
+    {
+     "nombre": "rádula"
+    },
+    {
+     "nombre": "linterna de Aristóteles"
+    },
+    {
+     "nombre": "quelíceros"
+    },
+    {
+     "nombre": "pico córneo"
+    }
+   ],
+   "textoAlelos": "normal, labios gruesos, protráctil, proyectable, desencajable, saco pelícano, faríngea doble, ventosa, filtro de barbas, rádula, linterna de Aristóteles, quelíceros, pico córneo",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 15,
+   "nombre": "Dientes",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno",
+     "finos"
+    ],
+    "texto": "Dominan ninguno y finos"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "finos"
+    },
+    {
+     "nombre": "molares"
+    },
+    {
+     "nombre": "placas trituradoras"
+    },
+    {
+     "nombre": "colmillos"
+    },
+    {
+     "nombre": "colmillos de víbora"
+    },
+    {
+     "nombre": "filas de tiburón"
+    },
+    {
+     "nombre": "espiral"
+    },
+    {
+     "nombre": "barbas de ballena"
+    },
+    {
+     "nombre": "colmillo de narval"
+    }
+   ],
+   "textoAlelos": "ninguno, finos, molares, placas trituradoras, colmillos, colmillos de víbora, filas de tiburón, espiral, barbas de ballena, colmillo de narval"
+  },
+  {
+   "n": 16,
+   "nombre": "Tipo de ojo",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "con tapetum"
+    },
+    {
+     "nombre": "espejo"
+    },
+    {
+     "nombre": "burbuja"
+    },
+    {
+     "nombre": "telescopio"
+    },
+    {
+     "nombre": "tubular"
+    },
+    {
+     "nombre": "pedunculado"
+    },
+    {
+     "nombre": "dividido"
+    },
+    {
+     "nombre": "compuesto"
+    },
+    {
+     "nombre": "estenopeico"
+    },
+    {
+     "nombre": "cámara",
+     "nota": "ojo de cámara de invertebrado",
+     "bloqueado": true
+    },
+    {
+     "nombre": "ocelos en el manto"
+    },
+    {
+     "nombre": "tercer ojo"
+    },
+    {
+     "nombre": "ciego",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "normal, con tapetum, espejo, burbuja, telescopio, tubular, pedunculado, dividido, compuesto, estenopeico, cámara (ojo de cámara de invertebrado), ocelos en el manto, tercer ojo, ciego",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 17,
+   "nombre": "Tamaño de ojos",
+   "crom": 2,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de diminutos a enormes",
+   "textoAlelos": "de diminutos a enormes"
+  },
+  {
+   "n": 18,
+   "nombre": "Número de ojos",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "2"
+    ],
+    "texto": "Domina 2"
+   },
+   "alelos": [
+    {
+     "nombre": "0"
+    },
+    {
+     "nombre": "2"
+    },
+    {
+     "nombre": "4"
+    },
+    {
+     "nombre": "8"
+    },
+    {
+     "nombre": "muchos"
+    }
+   ],
+   "textoAlelos": "0, 2, 4, 8, muchos"
+  },
+  {
+   "n": 19,
+   "nombre": "Respiración",
+   "crom": 2,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante (puede tener dos, como branquias y laberinto)"
+   },
+   "alelos": [
+    {
+     "nombre": "branquias"
+    },
+    {
+     "nombre": "hendiduras de tiburón"
+    },
+    {
+     "nombre": "branquias externas"
+    },
+    {
+     "nombre": "cerata"
+    },
+    {
+     "nombre": "corona plumosa"
+    },
+    {
+     "nombre": "pulmones en libro"
+    },
+    {
+     "nombre": "laberinto"
+    },
+    {
+     "nombre": "pulmones"
+    },
+    {
+     "nombre": "cutánea"
+    }
+   ],
+   "textoAlelos": "branquias, hendiduras de tiburón, branquias externas, cerata, corona plumosa, pulmones en libro, laberinto, pulmones, cutánea"
+  },
+  {
+   "n": 20,
+   "nombre": "Cola",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "horquillada",
+     "redonda",
+     "truncada"
+    ],
+    "texto": "Dominan horquillada, redonda y truncada"
+   },
+   "alelos": [
+    {
+     "nombre": "sin cola"
+    },
+    {
+     "nombre": "truncada"
+    },
+    {
+     "nombre": "redonda"
+    },
+    {
+     "nombre": "pala"
+    },
+    {
+     "nombre": "abanico"
+    },
+    {
+     "nombre": "delta"
+    },
+    {
+     "nombre": "velo"
+    },
+    {
+     "nombre": "media luna"
+    },
+    {
+     "nombre": "corona"
+    },
+    {
+     "nombre": "doble"
+    },
+    {
+     "nombre": "mariposa"
+    },
+    {
+     "nombre": "plakat"
+    },
+    {
+     "nombre": "bandera"
+    },
+    {
+     "nombre": "lira"
+    },
+    {
+     "nombre": "espada"
+    },
+    {
+     "nombre": "doble espada"
+    },
+    {
+     "nombre": "horquillada"
+    },
+    {
+     "nombre": "lunada"
+    },
+    {
+     "nombre": "heterocerca"
+    },
+    {
+     "nombre": "hipocerca"
+    },
+    {
+     "nombre": "protocerca"
+    },
+    {
+     "nombre": "dificerca"
+    },
+    {
+     "nombre": "clavus"
+    },
+    {
+     "nombre": "cola de rata"
+    },
+    {
+     "nombre": "lanceolada"
+    },
+    {
+     "nombre": "filamentosa"
+    },
+    {
+     "nombre": "cetáceo"
+    },
+    {
+     "nombre": "cocodrilo"
+    },
+    {
+     "nombre": "prensil"
+    },
+    {
+     "nombre": "látigo"
+    },
+    {
+     "nombre": "abanico de urópodos"
+    },
+    {
+     "nombre": "telson"
+    },
+    {
+     "nombre": "renacuajo"
+    },
+    {
+     "nombre": "foliácea"
+    },
+    {
+     "nombre": "cometa",
+     "fantasia": true
+    },
+    {
+     "nombre": "trilobulada",
+     "fantasia": true
+    },
+    {
+     "nombre": "hélice",
+     "fantasia": true
+    },
+    {
+     "nombre": "nebulosa",
+     "fantasia": true
+    },
+    {
+     "nombre": "maza",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "sin cola, truncada, redonda, pala, abanico, delta, velo, media luna, corona, doble, mariposa, plakat, bandera, lira, espada, doble espada, horquillada, lunada, heterocerca, hipocerca, protocerca, dificerca, clavus, cola de rata, lanceolada, filamentosa, cetáceo, cocodrilo, prensil, látigo, abanico de urópodos, telson, renacuajo, foliácea, ✦ cometa, ✦ trilobulada, ✦ hélice, ✦ nebulosa, ✦ maza",
+   "tieneFantasia": true
+  },
+  {
+   "n": 21,
+   "nombre": "Largo de cola",
+   "crom": 3,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de corta a muy larga",
+   "textoAlelos": "de corta a muy larga"
+  },
+  {
+   "n": 22,
+   "nombre": "Dorsal",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "simple",
+     "doble"
+    ],
+    "texto": "Dominan simple y doble"
+   },
+   "alelos": [
+    {
+     "nombre": "ausente"
+    },
+    {
+     "nombre": "simple"
+    },
+    {
+     "nombre": "doble"
+    },
+    {
+     "nombre": "continua"
+    },
+    {
+     "nombre": "vela"
+    },
+    {
+     "nombre": "espinosa"
+    },
+    {
+     "nombre": "cresta"
+    },
+    {
+     "nombre": "retráctil"
+    },
+    {
+     "nombre": "gatillo"
+    },
+    {
+     "nombre": "filamento"
+    },
+    {
+     "nombre": "señuelo",
+     "bloqueado": true
+    },
+    {
+     "nombre": "ventosa"
+    }
+   ],
+   "textoAlelos": "ausente, simple, doble, continua, vela, espinosa, cresta, retráctil, gatillo, filamento, señuelo, ventosa",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 23,
+   "nombre": "Altura de dorsal",
+   "crom": 3,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de baja a muy alta",
+   "textoAlelos": "de baja a muy alta"
+  },
+  {
+   "n": 24,
+   "nombre": "Pectorales",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normales"
+    ],
+    "texto": "Domina normales"
+   },
+   "alelos": [
+    {
+     "nombre": "normales"
+    },
+    {
+     "nombre": "abanico"
+    },
+    {
+     "nombre": "lobuladas"
+    },
+    {
+     "nombre": "radios-dedo"
+    },
+    {
+     "nombre": "manos"
+    },
+    {
+     "nombre": "patas"
+    },
+    {
+     "nombre": "ondulantes"
+    },
+    {
+     "nombre": "alas de manta"
+    },
+    {
+     "nombre": "alas de vuelo"
+    },
+    {
+     "nombre": "plumas venenosas"
+    },
+    {
+     "nombre": "orejas"
+    }
+   ],
+   "textoAlelos": "normales, abanico, lobuladas, radios-dedo, manos, patas, ondulantes, alas de manta, alas de vuelo, plumas venenosas, orejas"
+  },
+  {
+   "n": 25,
+   "nombre": "Pélvicas",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normales"
+    ],
+    "texto": "Domina normales"
+   },
+   "alelos": [
+    {
+     "nombre": "ausentes"
+    },
+    {
+     "nombre": "normales"
+    },
+    {
+     "nombre": "espina"
+    },
+    {
+     "nombre": "filamentos"
+    },
+    {
+     "nombre": "plumeros"
+    },
+    {
+     "nombre": "ventosa"
+    },
+    {
+     "nombre": "trípode"
+    },
+    {
+     "nombre": "patas",
+     "nota": "propuesto, pendiente del dueño",
+     "fuente": "kit/ALELOS_NUEVOS.md"
+    }
+   ],
+   "textoAlelos": "ausentes, normales, espina, filamentos, plumeros, ventosa, trípode"
+  },
+  {
+   "n": 26,
+   "nombre": "Anal",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "larga"
+    },
+    {
+     "nombre": "ondulante"
+    },
+    {
+     "nombre": "gonopodio",
+     "sexo": "macho",
+     "nota": "solo machos"
+    }
+   ],
+   "textoAlelos": "normal, larga, ondulante, gonopodio (solo machos)"
+  },
+  {
+   "n": 27,
+   "nombre": "Aletas extra",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "adiposa"
+    },
+    {
+     "nombre": "aletillas"
+    },
+    {
+     "nombre": "remos"
+    },
+    {
+     "nombre": "faldón"
+    },
+    {
+     "nombre": "lóbulos"
+    },
+    {
+     "nombre": "parapodios"
+    },
+    {
+     "nombre": "peines ciliares"
+    }
+   ],
+   "textoAlelos": "ninguna, adiposa, aletillas, remos, faldón, lóbulos, parapodios, peines ciliares"
+  },
+  {
+   "n": 28,
+   "nombre": "Largo de aletas",
+   "crom": 3,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de cortas a velo",
+   "textoAlelos": "de cortas a velo"
+  },
+  {
+   "n": 29,
+   "nombre": "Extremidades",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "patas articuladas"
+    },
+    {
+     "nombre": "pinzas cortadoras"
+    },
+    {
+     "nombre": "pinzas trituradoras"
+    },
+    {
+     "nombre": "pinzas asimétricas"
+    },
+    {
+     "nombre": "brazos con ventosas"
+    },
+    {
+     "nombre": "brazos con ganchos"
+    },
+    {
+     "nombre": "tentáculos"
+    }
+   ],
+   "textoAlelos": "ninguna, patas articuladas, pinzas cortadoras, pinzas trituradoras, pinzas asimétricas, brazos con ventosas, brazos con ganchos, tentáculos"
+  },
+  {
+   "n": 30,
+   "nombre": "Antenas",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "simples"
+    },
+    {
+     "nombre": "birrámeas"
+    },
+    {
+     "nombre": "plumosas"
+    },
+    {
+     "nombre": "larguísimas"
+    }
+   ],
+   "textoAlelos": "ninguna, simples, birrámeas, plumosas, larguísimas"
+  },
+  {
+   "n": 31,
+   "nombre": "Barbillones",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "cortos"
+    },
+    {
+     "nombre": "largos"
+    },
+    {
+     "nombre": "bigotes"
+    }
+   ],
+   "textoAlelos": "ninguno, cortos, largos, bigotes"
+  },
+  {
+   "n": 32,
+   "nombre": "Variante de aletas",
+   "crom": 3,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "membrana de murciélago",
+     "fantasia": true
+    },
+    {
+     "nombre": "pétalos",
+     "fantasia": true
+    },
+    {
+     "nombre": "cristal nervado",
+     "fantasia": true
+    },
+    {
+     "nombre": "ígneas",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "normal, ✦ membrana de murciélago, ✦ pétalos, ✦ cristal nervado, ✦ ígneas",
+   "tieneFantasia": true
+  },
+  {
+   "n": 33,
+   "nombre": "Escamas",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "cicloides",
+     "ctenoides"
+    ],
+    "texto": "Dominan cicloides y ctenoides"
+   },
+   "alelos": [
+    {
+     "nombre": "sin escamas"
+    },
+    {
+     "nombre": "cicloides"
+    },
+    {
+     "nombre": "ctenoides"
+    },
+    {
+     "nombre": "cosmoideas"
+    },
+    {
+     "nombre": "ganoideas"
+    },
+    {
+     "nombre": "placoideas"
+    },
+    {
+     "nombre": "escudos"
+    },
+    {
+     "nombre": "osteodermos"
+    }
+   ],
+   "textoAlelos": "sin escamas, cicloides, ctenoides, cosmoideas, ganoideas, placoideas, escudos, osteodermos"
+  },
+  {
+   "n": 34,
+   "nombre": "Piel",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "lisa"
+    ],
+    "texto": "Domina lisa"
+   },
+   "alelos": [
+    {
+     "nombre": "lisa"
+    },
+    {
+     "nombre": "verrugosa"
+    },
+    {
+     "nombre": "gelatinosa"
+    },
+    {
+     "nombre": "translúcida"
+    },
+    {
+     "nombre": "papilas"
+    },
+    {
+     "nombre": "tubérculos"
+    },
+    {
+     "nombre": "flecos"
+    },
+    {
+     "nombre": "pelaje"
+    },
+    {
+     "nombre": "plumas"
+    }
+   ],
+   "textoAlelos": "lisa, verrugosa, gelatinosa, translúcida, papilas, tubérculos, flecos, pelaje, plumas"
+  },
+  {
+   "n": 35,
+   "nombre": "Caparazón",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "liso"
+    },
+    {
+     "nombre": "espinoso"
+    },
+    {
+     "nombre": "con cuernos"
+    },
+    {
+     "nombre": "espiral"
+    },
+    {
+     "nombre": "planispiral"
+    },
+    {
+     "nombre": "bivalvo"
+    },
+    {
+     "nombre": "cónico"
+    },
+    {
+     "nombre": "8 placas"
+    },
+    {
+     "nombre": "vítreo"
+    },
+    {
+     "nombre": "prestado"
+    }
+   ],
+   "textoAlelos": "ninguno, liso, espinoso, con cuernos, espiral, planispiral, bivalvo, cónico, 8 placas, vítreo, prestado"
+  },
+  {
+   "n": 36,
+   "nombre": "Adorno de cabeza",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "gorro oranda"
+    },
+    {
+     "nombre": "pompones"
+    },
+    {
+     "nombre": "bolsas de burbuja"
+    },
+    {
+     "nombre": "cuerno"
+    },
+    {
+     "nombre": "cresta"
+    },
+    {
+     "nombre": "joroba"
+    },
+    {
+     "nombre": "corona de espinas"
+    },
+    {
+     "nombre": "corona de tentáculos"
+    },
+    {
+     "nombre": "multicabeza",
+     "fantasia": true,
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguno, gorro oranda, pompones, bolsas de burbuja, cuerno, cresta, joroba, corona de espinas, corona de tentáculos, ✦ multicabeza",
+   "tieneFantasia": true,
+   "tieneBloqueados": true
+  },
+  {
+   "n": 37,
+   "nombre": "Adorno de cuerpo",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "cirros"
+    },
+    {
+     "nombre": "flecos"
+    },
+    {
+     "nombre": "apéndices foliares"
+    },
+    {
+     "nombre": "barba"
+    },
+    {
+     "nombre": "bolsa gular"
+    },
+    {
+     "nombre": "mandíbula nupcial"
+    }
+   ],
+   "textoAlelos": "ninguno, cirros, flecos, apéndices foliares, barba, bolsa gular, mandíbula nupcial"
+  },
+  {
+   "n": 38,
+   "nombre": "Adorno luminoso",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "collar luminoso"
+    }
+   ],
+   "textoAlelos": "ninguno, collar luminoso"
+  },
+  {
+   "n": 39,
+   "nombre": "Acompañantes",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "anémonas en las pinzas"
+    },
+    {
+     "nombre": "algas decoradoras"
+    },
+    {
+     "nombre": "percebes"
+    }
+   ],
+   "textoAlelos": "ninguno, anémonas en las pinzas, algas decoradoras, percebes"
+  },
+  {
+   "n": 40,
+   "nombre": "Adorno ✦",
+   "crom": 4,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "cristales",
+     "fantasia": true
+    },
+    {
+     "nombre": "flores",
+     "fantasia": true
+    },
+    {
+     "nombre": "halo",
+     "fantasia": true
+    },
+    {
+     "nombre": "alas de mariposa",
+     "fantasia": true
+    },
+    {
+     "nombre": "fuegos fatuos",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "ninguno, cristales, flores, halo, alas de mariposa, fuegos fatuos",
+   "fantasia": true,
+   "tieneFantasia": true
+  },
+  {
+   "n": 41,
+   "nombre": "Tono base",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, por el camino más corto de la rueda"
+   },
+   "rango": "rueda de color de 0° a 360°",
+   "circular": true,
+   "textoAlelos": "rueda de color de 0° a 360°"
+  },
+  {
+   "n": 42,
+   "nombre": "Luminosidad base",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de oscuro a claro",
+   "textoAlelos": "de oscuro a claro"
+  },
+  {
+   "n": 43,
+   "nombre": "Saturación",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de gris a muy vivo",
+   "textoAlelos": "de gris a muy vivo"
+  },
+  {
+   "n": 44,
+   "nombre": "Tono secundario",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, por el camino más corto de la rueda"
+   },
+   "rango": "rueda de color de 0° a 360°",
+   "circular": true,
+   "textoAlelos": "rueda de color de 0° a 360°"
+  },
+  {
+   "n": 45,
+   "nombre": "Acabado",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "mate"
+    ],
+    "texto": "Domina mate"
+   },
+   "alelos": [
+    {
+     "nombre": "mate"
+    },
+    {
+     "nombre": "pastel"
+    },
+    {
+     "nombre": "neón"
+    },
+    {
+     "nombre": "fluorescente"
+    },
+    {
+     "nombre": "metálico oro"
+    },
+    {
+     "nombre": "metálico plata"
+    },
+    {
+     "nombre": "metálico cobre"
+    },
+    {
+     "nombre": "nacarado"
+    },
+    {
+     "nombre": "translúcido"
+    },
+    {
+     "nombre": "negro profundo"
+    }
+   ],
+   "textoAlelos": "mate, pastel, neón, fluorescente, metálico oro, metálico plata, metálico cobre, nacarado, translúcido, negro profundo"
+  },
+  {
+   "n": 46,
+   "nombre": "Pigmentación",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "normal"
+    ],
+    "texto": "Domina normal (todas las variantes son recesivas, como en la naturaleza)"
+   },
+   "alelos": [
+    {
+     "nombre": "normal"
+    },
+    {
+     "nombre": "leucístico"
+    },
+    {
+     "nombre": "albino"
+    },
+    {
+     "nombre": "xántico"
+    },
+    {
+     "nombre": "eritrístico"
+    },
+    {
+     "nombre": "axántico"
+    },
+    {
+     "nombre": "melánico"
+    }
+   ],
+   "textoAlelos": "normal, leucístico, albino, xántico, eritrístico, axántico, melánico"
+  },
+  {
+   "n": 47,
+   "nombre": "Patrón",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante (dos patrones distintos se superponen)"
+   },
+   "alelos": [
+    {
+     "nombre": "liso"
+    },
+    {
+     "nombre": "ribete"
+    },
+    {
+     "nombre": "bicolor"
+    },
+    {
+     "nombre": "tuxedo"
+    },
+    {
+     "nombre": "panda"
+    },
+    {
+     "nombre": "máscara"
+    },
+    {
+     "nombre": "silla de montar"
+    },
+    {
+     "nombre": "rayas horizontales"
+    },
+    {
+     "nombre": "rayas verticales"
+    },
+    {
+     "nombre": "atigrado"
+    },
+    {
+     "nombre": "bandas de advertencia"
+    },
+    {
+     "nombre": "puntos"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "nombre": "dálmata"
+    },
+    {
+     "nombre": "leopardo"
+    },
+    {
+     "nombre": "jirafa"
+    },
+    {
+     "nombre": "reticulado"
+    },
+    {
+     "nombre": "laberinto"
+    },
+    {
+     "nombre": "marmolado"
+    },
+    {
+     "nombre": "mosaico"
+    },
+    {
+     "nombre": "perlado"
+    },
+    {
+     "nombre": "calicó"
+    },
+    {
+     "nombre": "kohaku"
+    },
+    {
+     "nombre": "sanke"
+    },
+    {
+     "nombre": "showa"
+    },
+    {
+     "nombre": "tancho"
+    },
+    {
+     "nombre": "ojos falsos"
+    },
+    {
+     "nombre": "disruptivo"
+    },
+    {
+     "nombre": "ombré"
+    },
+    {
+     "nombre": "contrasombreado"
+    },
+    {
+     "nombre": "franja lateral",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "banda única",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "banda ocular",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "rayas diagonales",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "chevrones",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "manchas dorsales",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "ocelo caudal",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "mancha humeral",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "anillos",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "vermiculado",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "escamas ribeteadas",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "degradado caudal",
+     "fuente": "kit/COLOR_GENOMA.md"
+    }
+   ],
+   "textoAlelos": "liso, ribete, bicolor, tuxedo, panda, máscara, silla de montar, rayas horizontales, rayas verticales, atigrado, bandas de advertencia, puntos, sal y pimienta, dálmata, leopardo, jirafa, reticulado, laberinto, marmolado, mosaico, perlado, calicó, kohaku, sanke, showa, tancho, ojos falsos, disruptivo, ombré, contrasombreado"
+  },
+  {
+   "n": 48,
+   "nombre": "Densidad del patrón",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de pocas marcas a muy denso",
+   "textoAlelos": "de pocas marcas a muy denso"
+  },
+  {
+   "n": 49,
+   "nombre": "Contraste del patrón",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de sutil a muy marcado",
+   "textoAlelos": "de sutil a muy marcado"
+  },
+  {
+   "n": 50,
+   "nombre": "Iridiscencia",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de ninguna a intensa",
+   "textoAlelos": "de ninguna a intensa"
+  },
+  {
+   "n": 51,
+   "nombre": "Bioluminiscencia",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "puntos"
+    },
+    {
+     "nombre": "líneas"
+    },
+    {
+     "nombre": "contorno"
+    },
+    {
+     "nombre": "señuelo",
+     "bloqueado": true
+    },
+    {
+     "nombre": "luz roja",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguna, puntos, líneas, contorno, señuelo, luz roja",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 52,
+   "nombre": "Fluorescencia",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "no"
+    ],
+    "texto": "Domina no"
+   },
+   "alelos": [
+    {
+     "nombre": "no"
+    },
+    {
+     "nombre": "sí"
+    }
+   ],
+   "textoAlelos": "no, sí"
+  },
+  {
+   "n": 53,
+   "nombre": "Efecto especial",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "cambio de color"
+    },
+    {
+     "nombre": "nubes de cromatóforos"
+    },
+    {
+     "nombre": "polarizado",
+     "bloqueado": true
+    },
+    {
+     "nombre": "ultranegro",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguno, cambio de color, nubes de cromatóforos, polarizado, ultranegro",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 54,
+   "nombre": "Librea juvenil",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "igual al adulto"
+    ],
+    "texto": "Domina igual al adulto"
+   },
+   "alelos": [
+    {
+     "nombre": "igual al adulto"
+    },
+    {
+     "nombre": "distinta del adulto"
+    }
+   ],
+   "textoAlelos": "igual al adulto, distinta del adulto"
+  },
+  {
+   "n": 55,
+   "nombre": "Color por dieta",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "fijo"
+    ],
+    "texto": "Domina fijo"
+   },
+   "alelos": [
+    {
+     "nombre": "fijo"
+    },
+    {
+     "nombre": "depende de la dieta"
+    }
+   ],
+   "textoAlelos": "fijo, depende de la dieta"
+  },
+  {
+   "n": 56,
+   "nombre": "Efecto ✦",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "holográfico",
+     "fantasia": true
+    },
+    {
+     "nombre": "galaxia",
+     "fantasia": true
+    },
+    {
+     "nombre": "glitch",
+     "fantasia": true
+    },
+    {
+     "nombre": "tinta viva",
+     "fantasia": true
+    },
+    {
+     "nombre": "arcoíris rotatorio",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "ninguno, holográfico, galaxia, glitch, tinta viva, arcoíris rotatorio",
+   "fantasia": true,
+   "tieneFantasia": true
+  },
+  {
+   "n": 57,
+   "nombre": "Defensa",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "espinas"
+    },
+    {
+     "nombre": "armadura"
+    },
+    {
+     "nombre": "moco"
+    },
+    {
+     "nombre": "inflarse"
+    },
+    {
+     "nombre": "tinta"
+    },
+    {
+     "nombre": "tinta luminosa"
+    },
+    {
+     "nombre": "veneno"
+    },
+    {
+     "nombre": "piel tóxica"
+    },
+    {
+     "nombre": "toxinas acumuladas"
+    },
+    {
+     "nombre": "autotomía"
+    },
+    {
+     "nombre": "tanatosis"
+    },
+    {
+     "nombre": "despliegue de ojos falsos"
+    },
+    {
+     "nombre": "urticantes robados",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguna, espinas, armadura, moco, inflarse, tinta, tinta luminosa, veneno, piel tóxica, toxinas acumuladas, autotomía, tanatosis, despliegue de ojos falsos, urticantes robados",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 58,
+   "nombre": "Electricidad",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "electrorrecepción"
+    },
+    {
+     "nombre": "descarga débil",
+     "bloqueado": true
+    },
+    {
+     "nombre": "descarga fuerte",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguna, electrorrecepción, descarga débil, descarga fuerte",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 59,
+   "nombre": "Sigilo",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "camuflaje"
+    },
+    {
+     "nombre": "contrailuminación"
+    },
+    {
+     "nombre": "transparencia"
+    },
+    {
+     "nombre": "mimetismo"
+    },
+    {
+     "nombre": "mimetismo agresivo"
+    }
+   ],
+   "textoAlelos": "ninguno, camuflaje, contrailuminación, transparencia, mimetismo, mimetismo agresivo"
+  },
+  {
+   "n": 60,
+   "nombre": "Movilidad extra",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "caminar"
+    },
+    {
+     "nombre": "saltar"
+    },
+    {
+     "nombre": "planear",
+     "bloqueado": true
+    },
+    {
+     "nombre": "propulsión a chorro",
+     "bloqueado": true
+    },
+    {
+     "nombre": "excavar"
+    },
+    {
+     "nombre": "enterrarse"
+    },
+    {
+     "nombre": "ventosa"
+    },
+    {
+     "nombre": "redes de burbujas"
+    }
+   ],
+   "textoAlelos": "ninguna, caminar, saltar, planear, propulsión a chorro, excavar, enterrarse, ventosa, redes de burbujas",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 61,
+   "nombre": "Sentidos",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "normales"
+    },
+    {
+     "nombre": "visión UV"
+    },
+    {
+     "nombre": "visión polarizada"
+    },
+    {
+     "nombre": "visión hiperespectral",
+     "bloqueado": true
+    },
+    {
+     "nombre": "magnetorrecepción"
+    },
+    {
+     "nombre": "ecolocalización",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "normales, visión UV, visión polarizada, visión hiperespectral, magnetorrecepción, ecolocalización",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 62,
+   "nombre": "Ataque",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "golpe de mantis"
+    },
+    {
+     "nombre": "chasquido"
+    },
+    {
+     "nombre": "escupir agua"
+    }
+   ],
+   "textoAlelos": "ninguno, golpe de mantis, chasquido, escupir agua"
+  },
+  {
+   "n": 63,
+   "nombre": "Rasgo ✦",
+   "crom": 7,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "telepatía de cardumen",
+     "fantasia": true
+    },
+    {
+     "nombre": "teletransporte corto",
+     "fantasia": true
+    },
+    {
+     "nombre": "controlar corrientes",
+     "fantasia": true
+    },
+    {
+     "nombre": "cristalización",
+     "fantasia": true
+    },
+    {
+     "nombre": "fase espectral",
+     "fantasia": true
+    },
+    {
+     "nombre": "crecimiento fractal",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "ninguno, telepatía de cardumen, teletransporte corto, controlar corrientes, cristalización, fase espectral, crecimiento fractal",
+   "fantasia": true,
+   "tieneFantasia": true
+  },
+  {
+   "n": 64,
+   "nombre": "Tipo de nado",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria, solo entre los compatibles con su cuerpo"
+   },
+   "alelos": [
+    {
+     "nombre": "ondulante de anguila"
+    },
+    {
+     "nombre": "pez común"
+    },
+    {
+     "nombre": "atún"
+    },
+    {
+     "nombre": "rígido"
+    },
+    {
+     "nombre": "raya"
+    },
+    {
+     "nombre": "remo pectoral"
+    },
+    {
+     "nombre": "anal ondulante"
+    },
+    {
+     "nombre": "chorro"
+    },
+    {
+     "nombre": "planeo"
+    },
+    {
+     "nombre": "deriva"
+    },
+    {
+     "nombre": "reptar"
+    },
+    {
+     "nombre": "cabeza abajo"
+    },
+    {
+     "nombre": "vertical"
+    },
+    {
+     "nombre": "sésil"
+    }
+   ],
+   "textoAlelos": "ondulante de anguila, pez común, atún, rígido, raya, remo pectoral, anal ondulante, chorro, planeo, deriva, reptar, cabeza abajo, vertical, sésil"
+  },
+  {
+   "n": 65,
+   "nombre": "Velocidad de nado",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de muy lenta a muy rápida (las partes la ajustan)",
+   "textoAlelos": "de muy lenta a muy rápida (las partes la ajustan)"
+  },
+  {
+   "n": 66,
+   "nombre": "Amplitud de ondulación",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de rígida a muy ondulante",
+   "textoAlelos": "de rígida a muy ondulante"
+  },
+  {
+   "n": 67,
+   "nombre": "Sociabilidad",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "solitario"
+    },
+    {
+     "nombre": "parejas"
+    },
+    {
+     "nombre": "harén"
+    },
+    {
+     "nombre": "jerarquía"
+    },
+    {
+     "nombre": "cardumen"
+    },
+    {
+     "nombre": "banco sincronizado"
+    },
+    {
+     "nombre": "colonia"
+    },
+    {
+     "nombre": "eusocial",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "solitario, parejas, harén, jerarquía, cardumen, banco sincronizado, colonia, eusocial",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 68,
+   "nombre": "Territorialidad",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de pacífico a muy territorial",
+   "textoAlelos": "de pacífico a muy territorial"
+  },
+  {
+   "n": 69,
+   "nombre": "Alimentación",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria"
+   },
+   "alelos": [
+    {
+     "nombre": "raspador de algas"
+    },
+    {
+     "nombre": "filtrador"
+    },
+    {
+     "nombre": "detritívoro"
+    },
+    {
+     "nombre": "carroñero"
+    },
+    {
+     "nombre": "limpiador"
+    },
+    {
+     "nombre": "omnívoro"
+    },
+    {
+     "nombre": "acecho"
+    },
+    {
+     "nombre": "cazador activo"
+    },
+    {
+     "nombre": "come escamas"
+    },
+    {
+     "nombre": "parásito"
+    }
+   ],
+   "textoAlelos": "raspador de algas, filtrador, detritívoro, carroñero, limpiador, omnívoro, acecho, cazador activo, come escamas, parásito"
+  },
+  {
+   "n": 70,
+   "nombre": "Ritmo",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "diurno"
+    },
+    {
+     "nombre": "crepuscular"
+    },
+    {
+     "nombre": "nocturno"
+    },
+    {
+     "nombre": "migración vertical"
+    },
+    {
+     "nombre": "lunar"
+    }
+   ],
+   "textoAlelos": "diurno, crepuscular, nocturno, migración vertical, lunar"
+  },
+  {
+   "n": 71,
+   "nombre": "Hábito",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "esconderse en grietas"
+    },
+    {
+     "nombre": "construir nido"
+    },
+    {
+     "nombre": "esculpir arena"
+    },
+    {
+     "nombre": "cultivar algas"
+    },
+    {
+     "nombre": "decorar el caparazón"
+    },
+    {
+     "nombre": "usar yunque"
+    },
+    {
+     "nombre": "acaparar"
+    }
+   ],
+   "textoAlelos": "ninguno, esconderse en grietas, construir nido, esculpir arena, cultivar algas, decorar el caparazón, usar yunque, acaparar"
+  },
+  {
+   "n": 72,
+   "nombre": "Reacción al toque",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria, solo entre las que su cuerpo permite"
+   },
+   "alelos": [
+    {
+     "nombre": "huye"
+    },
+    {
+     "nombre": "se esconde"
+    },
+    {
+     "nombre": "se entierra"
+    },
+    {
+     "nombre": "curioso"
+    },
+    {
+     "nombre": "sigue el dedo"
+    },
+    {
+     "nombre": "se infla"
+    },
+    {
+     "nombre": "suelta tinta"
+    },
+    {
+     "nombre": "cambia de color"
+    },
+    {
+     "nombre": "se hace el muerto"
+    },
+    {
+     "nombre": "muerde"
+    },
+    {
+     "nombre": "chispazo"
+    }
+   ],
+   "textoAlelos": "huye, se esconde, se entierra, curioso, sigue el dedo, se infla, suelta tinta, cambia de color, se hace el muerto, muerde, chispazo"
+  },
+  {
+   "n": 73,
+   "nombre": "Cortejo",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "despliegue de aletas"
+    },
+    {
+     "nombre": "danza"
+    },
+    {
+     "nombre": "danza espejo"
+    },
+    {
+     "nombre": "regalos"
+    },
+    {
+     "nombre": "canto"
+    },
+    {
+     "nombre": "beso"
+    }
+   ],
+   "textoAlelos": "ninguno, despliegue de aletas, danza, danza espejo, regalos, canto, beso"
+  },
+  {
+   "n": 74,
+   "nombre": "Juego",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "perseguir burbujas"
+    },
+    {
+     "nombre": "surfear el filtro"
+    },
+    {
+     "nombre": "anillos de burbujas"
+    }
+   ],
+   "textoAlelos": "ninguno, perseguir burbujas, surfear el filtro, anillos de burbujas"
+  },
+  {
+   "n": 75,
+   "nombre": "Audacia",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de tímido a audaz",
+   "textoAlelos": "de tímido a audaz"
+  },
+  {
+   "n": 76,
+   "nombre": "Actividad",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de tranquilo a hiperactivo",
+   "textoAlelos": "de tranquilo a hiperactivo"
+  },
+  {
+   "n": 77,
+   "nombre": "Curiosidad",
+   "crom": 8,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de indiferente a muy curioso",
+   "textoAlelos": "de indiferente a muy curioso"
+  },
+  {
+   "n": 78,
+   "nombre": "Sonido",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "silencioso"
+    ],
+    "texto": "Domina silencioso"
+   },
+   "alelos": [
+    {
+     "nombre": "silencioso"
+    },
+    {
+     "nombre": "gruñido"
+    },
+    {
+     "nombre": "estridulación"
+    },
+    {
+     "nombre": "chasquido"
+    },
+    {
+     "nombre": "zumbido"
+    },
+    {
+     "nombre": "clics"
+    },
+    {
+     "nombre": "canto"
+    },
+    {
+     "nombre": "nota musical",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "silencioso, gruñido, estridulación, chasquido, zumbido, clics, canto, ✦ nota musical",
+   "tieneFantasia": true
+  },
+  {
+   "n": 79,
+   "nombre": "Química",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "feromona de alarma"
+    },
+    {
+     "nombre": "de cortejo"
+    },
+    {
+     "nombre": "territorial"
+    },
+    {
+     "nombre": "reconocer parientes"
+    },
+    {
+     "nombre": "aroma visible",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "ninguna, feromona de alarma, de cortejo, territorial, reconocer parientes, ✦ aroma visible",
+   "tieneFantasia": true
+  },
+  {
+   "n": 80,
+   "nombre": "Relación con el sustrato",
+   "crom": 8,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "nadador libre"
+    },
+    {
+     "nombre": "cerca del fondo"
+    },
+    {
+     "nombre": "sobre el fondo"
+    },
+    {
+     "nombre": "enterrado"
+    },
+    {
+     "nombre": "perforador"
+    },
+    {
+     "nombre": "fijo"
+    },
+    {
+     "nombre": "flotante"
+    },
+    {
+     "nombre": "cavernícola"
+    },
+    {
+     "nombre": "trepador del cristal"
+    }
+   ],
+   "textoAlelos": "nadador libre, cerca del fondo, sobre el fondo, enterrado, perforador, fijo, flotante, cavernícola, trepador del cristal"
+  },
+  {
+   "n": 81,
+   "nombre": "Temperatura óptima",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de −2 °C a 80 °C",
+   "textoAlelos": "de −2 °C a 80 °C"
+  },
+  {
+   "n": 82,
+   "nombre": "Salinidad",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de agua dulce a agua marina",
+   "textoAlelos": "de agua dulce a agua marina"
+  },
+  {
+   "n": 83,
+   "nombre": "Profundidad",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de superficie a 11 000 m",
+   "textoAlelos": "de superficie a 11 000 m"
+  },
+  {
+   "n": 84,
+   "nombre": "Tolerancia",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de exigente a muy resistente (ancho de los rangos anteriores)",
+   "textoAlelos": "de exigente a muy resistente (ancho de los rangos anteriores)"
+  },
+  {
+   "n": 85,
+   "nombre": "Térmica",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "alelos": [
+    {
+     "nombre": "sangre fría"
+    },
+    {
+     "nombre": "intermedia"
+    },
+    {
+     "nombre": "sangre caliente"
+    }
+   ],
+   "textoAlelos": "sangre fría, intermedia, sangre caliente"
+  },
+  {
+   "n": 86,
+   "nombre": "Velocidad de crecimiento",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "multiplica el tiempo base: de 0,5× (crece el doble de rápido) a 2× (la mitad de rápido)",
+   "textoAlelos": "multiplica el tiempo base: de 0,5× (crece el doble de rápido) a 2× (la mitad de rápido)"
+  },
+  {
+   "n": 87,
+   "nombre": "Longevidad",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de 5× a 20× el tiempo de crecimiento (valor central 10×)",
+   "textoAlelos": "de 5× a 20× el tiempo de crecimiento (valor central 10×)"
+  },
+  {
+   "n": 88,
+   "nombre": "Reproducción",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria"
+   },
+   "alelos": [
+    {
+     "nombre": "huevos dispersos"
+    },
+    {
+     "nombre": "nido"
+    },
+    {
+     "nombre": "nido de burbujas"
+    },
+    {
+     "nombre": "incubación bucal"
+    },
+    {
+     "nombre": "bolsa del macho"
+    },
+    {
+     "nombre": "crías vivas"
+    },
+    {
+     "nombre": "placenta",
+     "bloqueado": true
+    },
+    {
+     "nombre": "gemación"
+    },
+    {
+     "nombre": "fisión"
+    }
+   ],
+   "textoAlelos": "huevos dispersos, nido, nido de burbujas, incubación bucal, bolsa del macho, crías vivas, placenta, gemación, fisión",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 89,
+   "nombre": "Tamaño de puesta",
+   "crom": 9,
+   "tipo": "C",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "rango": "de pocas a muchas crías, dentro del rango que fija el gen 88",
+   "textoAlelos": "de pocas a muchas crías, dentro del rango que fija el gen 88"
+  },
+  {
+   "n": 90,
+   "nombre": "Sistema sexual",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "macho y hembra"
+    ],
+    "texto": "Domina macho y hembra"
+   },
+   "alelos": [
+    {
+     "nombre": "macho y hembra"
+    },
+    {
+     "nombre": "cambio de sexo"
+    },
+    {
+     "nombre": "hermafrodita"
+    },
+    {
+     "nombre": "partenogénesis"
+    },
+    {
+     "nombre": "tres sexos",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "macho y hembra, cambio de sexo, hermafrodita, partenogénesis, ✦ tres sexos",
+   "tieneFantasia": true
+  },
+  {
+   "n": 91,
+   "nombre": "Ciclo vital",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "directo"
+    ],
+    "texto": "Domina directo"
+   },
+   "alelos": [
+    {
+     "nombre": "directo"
+    },
+    {
+     "nombre": "larva transparente"
+    },
+    {
+     "nombre": "zoea"
+    },
+    {
+     "nombre": "pólipo a medusa"
+    },
+    {
+     "nombre": "renacuajo"
+    },
+    {
+     "nombre": "ojo que migra"
+    },
+    {
+     "nombre": "neotenia"
+    },
+    {
+     "nombre": "crisálida",
+     "fantasia": true
+    },
+    {
+     "nombre": "forma ascendida",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "directo, larva transparente, zoea, pólipo a medusa, renacuajo, ojo que migra, neotenia, ✦ crisálida, ✦ forma ascendida",
+   "tieneFantasia": true
+  },
+  {
+   "n": 92,
+   "nombre": "Cuidado parental",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "macho"
+    },
+    {
+     "nombre": "hembra"
+    },
+    {
+     "nombre": "ambos"
+    },
+    {
+     "nombre": "cooperativo"
+    },
+    {
+     "nombre": "en el dorso"
+    }
+   ],
+   "textoAlelos": "ninguno, macho, hembra, ambos, cooperativo, en el dorso"
+  },
+  {
+   "n": 93,
+   "nombre": "Dimorfismo sexual",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "color"
+    },
+    {
+     "nombre": "tamaño"
+    },
+    {
+     "nombre": "aletas"
+    },
+    {
+     "nombre": "adornos nupciales"
+    }
+   ],
+   "textoAlelos": "ninguno, color, tamaño, aletas, adornos nupciales"
+  },
+  {
+   "n": 94,
+   "nombre": "Simbionte",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "bacterias luminosas"
+    },
+    {
+     "nombre": "algas internas"
+    },
+    {
+     "nombre": "anémona"
+    },
+    {
+     "nombre": "camarón compañero"
+    },
+    {
+     "nombre": "limpiadores"
+    },
+    {
+     "nombre": "rémora"
+    },
+    {
+     "nombre": "hongo luminoso",
+     "fantasia": true
+    }
+   ],
+   "textoAlelos": "ninguno, bacterias luminosas, algas internas, anémona, camarón compañero, limpiadores, rémora, ✦ hongo luminoso",
+   "tieneFantasia": true
+  },
+  {
+   "n": 95,
+   "nombre": "Fisiología especial",
+   "crom": 9,
+   "tipo": "D",
+   "fuente": "documento, Tabla de genes",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "anticongelante",
+     "bloqueado": true
+    },
+    {
+     "nombre": "sangre azul"
+    },
+    {
+     "nombre": "sangre transparente"
+    },
+    {
+     "nombre": "sangre caliente regional",
+     "bloqueado": true
+    },
+    {
+     "nombre": "respirar aire"
+    },
+    {
+     "nombre": "estivación"
+    },
+    {
+     "nombre": "metabolismo sin oxígeno"
+    },
+    {
+     "nombre": "regeneración"
+    },
+    {
+     "nombre": "fotosíntesis",
+     "bloqueado": true
+    },
+    {
+     "nombre": "criptobiosis"
+    },
+    {
+     "nombre": "rejuvenecimiento",
+     "bloqueado": true
+    }
+   ],
+   "textoAlelos": "ninguna, anticongelante, sangre azul, sangre transparente, sangre caliente regional, respirar aire, estivación, metabolismo sin oxígeno, regeneración, fotosíntesis, criptobiosis, rejuvenecimiento",
+   "tieneBloqueados": true
+  },
+  {
+   "n": 96,
+   "nombre": "Luminosidad secundaria",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "luz2 (ya existe en el Lab: pasa a ser gen)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de oscuro a claro",
+   "rango": "de oscuro a claro"
+  },
+  {
+   "n": 97,
+   "nombre": "Saturación secundaria",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "sat2 (ídem)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de gris a muy vivo",
+   "rango": "de gris a muy vivo"
+  },
+  {
+   "n": 98,
+   "nombre": "Tono de acento",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "acento (color; tercer color)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, camino corto"
+   },
+   "textoAlelos": "rueda de 0° a 360°",
+   "rango": "rueda de 0° a 360°",
+   "circular": true
+  },
+  {
+   "n": 99,
+   "nombre": "Uso del acento",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "acento_uso",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguno"
+    ],
+    "texto": "Domina ninguno"
+   },
+   "textoAlelos": "ninguno, zonas de acento de las piezas, patrón secundario, ojos y labios, puntas de aleta",
+   "alelos": [
+    {
+     "nombre": "ninguno"
+    },
+    {
+     "nombre": "zonas de acento de las piezas"
+    },
+    {
+     "nombre": "patrón secundario"
+    },
+    {
+     "nombre": "ojos y labios"
+    },
+    {
+     "nombre": "puntas de aleta"
+    }
+   ]
+  },
+  {
+   "n": 100,
+   "nombre": "Color de aletas",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "aletas_modo (+ fin cuando es \"propio\")",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "como el cuerpo"
+    ],
+    "texto": "Domina como el cuerpo"
+   },
+   "textoAlelos": "como el cuerpo, secundario, acento, propio, transparente, oscurecido hacia el borde",
+   "alelos": [
+    {
+     "nombre": "como el cuerpo"
+    },
+    {
+     "nombre": "secundario"
+    },
+    {
+     "nombre": "acento"
+    },
+    {
+     "nombre": "propio"
+    },
+    {
+     "nombre": "transparente"
+    },
+    {
+     "nombre": "oscurecido hacia el borde"
+    }
+   ]
+  },
+  {
+   "n": 101,
+   "nombre": "Tono de aletas",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "fin",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, camino corto"
+   },
+   "textoAlelos": "rueda de 0° a 360°",
+   "rango": "rueda de 0° a 360°",
+   "circular": true
+  },
+  {
+   "n": 102,
+   "nombre": "Vientre",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "vientre_modo (+ belly como intensidad)",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "claro"
+    ],
+    "texto": "Domina claro"
+   },
+   "textoAlelos": "igual al cuerpo, claro (contrasombreado), oscuro (contrasombreado invertido), de color secundario, de color de acento",
+   "alelos": [
+    {
+     "nombre": "igual al cuerpo"
+    },
+    {
+     "nombre": "claro",
+     "nota": "contrasombreado"
+    },
+    {
+     "nombre": "oscuro",
+     "nota": "contrasombreado invertido"
+    },
+    {
+     "nombre": "secundario"
+    },
+    {
+     "nombre": "acento"
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "nombre": "Zona del patrón",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "patron_zona",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "todo el cuerpo"
+    ],
+    "texto": "Domina todo el cuerpo"
+   },
+   "textoAlelos": "todo el cuerpo, dorso, flancos, vientre, cabeza, mitad trasera, pedúnculo y cola, solo aletas",
+   "alelos": [
+    {
+     "nombre": "todo el cuerpo"
+    },
+    {
+     "nombre": "dorso"
+    },
+    {
+     "nombre": "flancos"
+    },
+    {
+     "nombre": "vientre"
+    },
+    {
+     "nombre": "cabeza"
+    },
+    {
+     "nombre": "mitad trasera"
+    },
+    {
+     "nombre": "pedúnculo y cola"
+    },
+    {
+     "nombre": "solo aletas"
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "nombre": "Orientación del patrón",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "patron_ang (solo afecta a patrones direccionales)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "ángulo de 0° (horizontal) a 90° (vertical), con diagonales en medio",
+   "rango": "ángulo de 0° (horizontal) a 90° (vertical), con diagonales en medio"
+  },
+  {
+   "n": 105,
+   "nombre": "Segundo patrón",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "patron2 (ya existe en el Lab: pasa a ser gen propio, con su zona)",
+   "herencia": {
+    "tipo": "codominante",
+    "texto": "Codominante"
+   },
+   "textoAlelos": "los mismos alelos que el gen 47",
+   "alelosDe": 47,
+   "alelos": [
+    {
+     "nombre": "liso"
+    },
+    {
+     "nombre": "ribete"
+    },
+    {
+     "nombre": "bicolor"
+    },
+    {
+     "nombre": "tuxedo"
+    },
+    {
+     "nombre": "panda"
+    },
+    {
+     "nombre": "máscara"
+    },
+    {
+     "nombre": "silla de montar"
+    },
+    {
+     "nombre": "rayas horizontales"
+    },
+    {
+     "nombre": "rayas verticales"
+    },
+    {
+     "nombre": "atigrado"
+    },
+    {
+     "nombre": "bandas de advertencia"
+    },
+    {
+     "nombre": "puntos"
+    },
+    {
+     "nombre": "sal y pimienta"
+    },
+    {
+     "nombre": "dálmata"
+    },
+    {
+     "nombre": "leopardo"
+    },
+    {
+     "nombre": "jirafa"
+    },
+    {
+     "nombre": "reticulado"
+    },
+    {
+     "nombre": "laberinto"
+    },
+    {
+     "nombre": "marmolado"
+    },
+    {
+     "nombre": "mosaico"
+    },
+    {
+     "nombre": "perlado"
+    },
+    {
+     "nombre": "calicó"
+    },
+    {
+     "nombre": "kohaku"
+    },
+    {
+     "nombre": "sanke"
+    },
+    {
+     "nombre": "showa"
+    },
+    {
+     "nombre": "tancho"
+    },
+    {
+     "nombre": "ojos falsos"
+    },
+    {
+     "nombre": "disruptivo"
+    },
+    {
+     "nombre": "ombré"
+    },
+    {
+     "nombre": "contrasombreado"
+    },
+    {
+     "nombre": "franja lateral",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "banda única",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "banda ocular",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "rayas diagonales",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "chevrones",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "manchas dorsales",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "ocelo caudal",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "mancha humeral",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "anillos",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "vermiculado",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "escamas ribeteadas",
+     "fuente": "kit/COLOR_GENOMA.md"
+    },
+    {
+     "nombre": "degradado caudal",
+     "fuente": "kit/COLOR_GENOMA.md"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "nombre": "Zona del segundo patrón",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "patron2_zona",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "todo el cuerpo"
+    ],
+    "texto": "Domina todo el cuerpo"
+   },
+   "textoAlelos": "los mismos alelos que el gen 103",
+   "alelosDe": 103,
+   "alelos": [
+    {
+     "nombre": "todo el cuerpo"
+    },
+    {
+     "nombre": "dorso"
+    },
+    {
+     "nombre": "flancos"
+    },
+    {
+     "nombre": "vientre"
+    },
+    {
+     "nombre": "cabeza"
+    },
+    {
+     "nombre": "mitad trasera"
+    },
+    {
+     "nombre": "pedúnculo y cola"
+    },
+    {
+     "nombre": "solo aletas"
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "nombre": "Patrón de aletas",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA.md",
+   "campo": "aletas_patron",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "liso"
+    ],
+    "texto": "Domina liso"
+   },
+   "textoAlelos": "liso, igual que el cuerpo, radios marcados, ribete, bandas, puntos, ocelo, puntas de color",
+   "alelos": [
+    {
+     "nombre": "liso"
+    },
+    {
+     "nombre": "igual que el cuerpo"
+    },
+    {
+     "nombre": "radios marcados"
+    },
+    {
+     "nombre": "ribete"
+    },
+    {
+     "nombre": "bandas"
+    },
+    {
+     "nombre": "puntos"
+    },
+    {
+     "nombre": "ocelo"
+    },
+    {
+     "nombre": "puntas de color"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "nombre": "Zona destacada",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "zona_color",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "textoAlelos": "ninguna, mentón y garganta, hocico, coronilla, cabeza entera, nuca y lomo, pedúnculo, mitad trasera, opérculo",
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "mentón y garganta"
+    },
+    {
+     "nombre": "hocico"
+    },
+    {
+     "nombre": "coronilla"
+    },
+    {
+     "nombre": "cabeza entera"
+    },
+    {
+     "nombre": "nuca y lomo"
+    },
+    {
+     "nombre": "pedúnculo"
+    },
+    {
+     "nombre": "mitad trasera"
+    },
+    {
+     "nombre": "opérculo"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "nombre": "Tono de la zona destacada",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "zona_tono (color)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, camino corto"
+   },
+   "textoAlelos": "rueda de 0° a 360°",
+   "rango": "rueda de 0° a 360°",
+   "circular": true
+  },
+  {
+   "n": 110,
+   "nombre": "Luminosidad de la zona destacada",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "parte de zona_tono",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de oscuro a claro (incluye blanco y negro)",
+   "rango": "de oscuro a claro (incluye blanco y negro)"
+  },
+  {
+   "n": 111,
+   "nombre": "Aleta destacada",
+   "crom": 5,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "aleta_color",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "ninguna"
+    ],
+    "texto": "Domina ninguna"
+   },
+   "textoAlelos": "ninguna, caudal, dorsal, anal, pectorales, pélvicas, impares (dorsal, anal y caudal), pares",
+   "alelos": [
+    {
+     "nombre": "ninguna"
+    },
+    {
+     "nombre": "caudal"
+    },
+    {
+     "nombre": "dorsal"
+    },
+    {
+     "nombre": "anal"
+    },
+    {
+     "nombre": "pectorales"
+    },
+    {
+     "nombre": "pélvicas"
+    },
+    {
+     "nombre": "impares",
+     "nota": "dorsal, anal y caudal"
+    },
+    {
+     "nombre": "pares"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "nombre": "Tono de la aleta destacada",
+   "crom": 5,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "aleta_tono (color)",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": true,
+    "texto": "Intermedia, camino corto"
+   },
+   "textoAlelos": "rueda de 0° a 360°",
+   "rango": "rueda de 0° a 360°",
+   "circular": true
+  },
+  {
+   "n": 113,
+   "nombre": "Patrón de aletas en",
+   "crom": 6,
+   "tipo": "D",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "aletas_patron_en",
+   "herencia": {
+    "tipo": "domina",
+    "dominantes": [
+     "todas"
+    ],
+    "texto": "Domina todas"
+   },
+   "textoAlelos": "todas, solo la destacada, caudal, dorsal, impares, pares",
+   "alelos": [
+    {
+     "nombre": "todas"
+    },
+    {
+     "nombre": "solo la destacada"
+    },
+    {
+     "nombre": "caudal"
+    },
+    {
+     "nombre": "dorsal"
+    },
+    {
+     "nombre": "impares"
+    },
+    {
+     "nombre": "pares"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "nombre": "Densidad del segundo patrón",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "patron2_d",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de pocas marcas a muy denso",
+   "rango": "de pocas marcas a muy denso"
+  },
+  {
+   "n": 115,
+   "nombre": "Contraste del segundo patrón",
+   "crom": 6,
+   "tipo": "C",
+   "fuente": "kit/COLOR_GENOMA_2.md",
+   "campo": "patron2_c",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de sutil a muy marcado",
+   "rango": "de sutil a muy marcado"
+  },
+  {
+   "n": 116,
+   "nombre": "Variante de cuerpo",
+   "crom": 1,
+   "tipo": "D",
+   "fuente": "kit/FORMA_PLANOS.md, sección c",
+   "herencia": {
+    "tipo": "aleatoria",
+    "texto": "Aleatoria"
+   },
+   "textoAlelos": "los cuerpos del plano (lista de planos/<plano>.json → cuerpos), ordenados por parecido",
+   "alelos": [
+    {
+     "nombre": "cuerpo"
+    }
+   ],
+   "dinamico": true
+  },
+  {
+   "n": 117,
+   "nombre": "Largo de extremidades",
+   "crom": 3,
+   "tipo": "C",
+   "fuente": "kit/FORMA_PLANOS.md, sección c",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de cortas a muy largas: patas, brazos y tentáculos",
+   "rango": "de cortas a muy largas: patas, brazos y tentáculos"
+  },
+  {
+   "n": 118,
+   "nombre": "Tamaño de pinzas",
+   "crom": 3,
+   "tipo": "C",
+   "fuente": "kit/FORMA_PLANOS.md, sección c",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de pequeñas a enormes",
+   "rango": "de pequeñas a enormes"
+  },
+  {
+   "n": 119,
+   "nombre": "Largo de pico u hocico",
+   "crom": 2,
+   "tipo": "C",
+   "fuente": "kit/FORMA_PLANOS.md, sección c",
+   "herencia": {
+    "tipo": "intermedia",
+    "circular": false,
+    "texto": "Intermedia"
+   },
+   "textoAlelos": "de corto a muy largo",
+   "rango": "de corto a muy largo"
+  }
+ ]
+}

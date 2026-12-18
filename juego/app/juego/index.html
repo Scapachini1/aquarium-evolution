@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<script>
+// versión web: las texturas van en WebP a media resolución, y todo lo descargado queda guardado para usarlo sin conexión
+(() => { const f = window.fetch.bind(window); window.fetch = (u, o) => { let s = String(u && u.url || u); if (/\/out\/.*\.png(\?|$)/.test(new URL(s, document.baseURI).pathname)) s = new URL(s, document.baseURI).href.replace(/\.png(\?.*)?$/, ".webp"); else return f(u, o); return f(s, o); };
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(new URL("../../sw.js", location.href)).catch(() => {});
+  for (const [rel, arch] of [["manifest", "manifest.webmanifest"], ["apple-touch-icon", "icono.png"]]) { const l = document.createElement("link"); l.rel = rel; l.href = new URL("../../" + arch, location.href).href; document.head.append(l); } })();
+</script>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<meta charset="utf-8">
+
+<title>Aquarium: Evolution</title>
+<link rel="icon" href="icono.png">
+<!-- El dibujo del Laboratorio pide sus texturas a «../out/» respecto a la página. Con esta base, la página se
+     comporta como si estuviera en lab/ y todo lo relativo (texturas, catálogo) sale de la carpeta servida. -->
+<base href="../../lab/">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../app/juego/estilo.css">
+</head>
+<body class="arrancando">
+<main id="escenario">
+  <canvas id="lienzo" aria-label="El acuario"></canvas>
+  <div id="velo-dia" aria-hidden="true"></div>
+</main>
+
+<header id="rotulo" class="hud">
+  <button id="rotulo-tanque" class="rotulo" title="Cambiar de tanque">
+    <span class="rotulo-nombre" id="rotulo-nombre">Acuario</span>
+    <span class="rotulo-sub" id="rotulo-sub"></span>
+  </button>
+  <button id="volver-tanque" class="pastilla" hidden></button>
+  <button id="aviso-puesta" class="pastilla ambar" hidden></button>
+  <button id="aviso-llave" class="pastilla ambar" hidden title="Abrir otro tanque (T)"></button>
+</header>
+
+<div id="tiempo" class="hud" role="group" aria-label="Tiempo">
+  <div class="reloj" id="reloj" title="Reloj del acuario">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" class="aro"/><circle cx="12" cy="12" r="9.5" class="arco" id="reloj-arco" pathLength="100"/></svg>
+    <span id="reloj-texto">Día 1 · 00:00</span>
+  </div>
+  <div class="velocidades" id="velocidades"></div>
+</div>
+
+<nav id="muelle" class="hud" aria-label="Pantallas">
+  <button data-abre="catalogo" title="Catálogo: lo que has descubierto (C)">Catálogo</button>
+  <button data-abre="oceano" title="Océano: adonde van las que se van (O)">Océano</button>
+  <button data-abre="diario" title="Diario: lo que ha pasado (D)">Diario<span class="novedad" id="novedad-diario" hidden></span></button>
+  <button data-abre="laboratorio" title="Laboratorio: criaturas, piezas, cruces y tanques de prueba (se abre en otra ventana)">Laboratorio</button>
+  <button data-abre="partida" title="Partida: guardado y ajustes (P)">Partida</button>
+</nav>
+
+<div id="suceso" class="hud" aria-live="polite"></div>
+<div id="mini-pie" hidden></div>
+<aside id="panel" hidden></aside>
+<section id="hoja" hidden></section>
+<div id="dialogo" hidden></div>
+<div id="cargando">Preparando el acuario…</div>
+<div id="avisos" aria-live="polite"></div>
+<noscript><p class="fallo">El Acuario necesita JavaScript.</p></noscript>
+<script type="module" src="../app/juego/js/main.js"></script>
+</body>
+</html>

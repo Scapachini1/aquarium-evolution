@@ -1,0 +1,54 @@
+[
+ {
+  "id": "gen1-mi",
+  "texto": "El grupo MI no nombra planos en la tabla «Planos corporales» («punto de partida del caldo primordial»): el motor usa un solo plano, «microorganismo»."
+ },
+ {
+  "id": "gen1-fantasia-grupo",
+  "texto": "Los planos ✦ (dragón marino, hidra multicabeza…) no tienen grupo en el documento: el motor les da el grupo «✦», que en un tanque real no cruza con ningún otro grupo."
+ },
+ {
+  "id": "crom-color",
+  "texto": "COLOR_GENOMA.md y COLOR_GENOMA_2.md dicen «cromosomas 5 (color) y 6 (patrón)» sin repartir gen a gen. Reparto usado: los que llevan «patrón» en el nombre (103–107, 113–115) al 6 y el resto (96–102, 108–112) al 5; coincide con lab/js/catalogo_genes.js para 96–107."
+ },
+ {
+  "id": "gen47-orden",
+  "texto": "Los 12 alelos nuevos del gen 47 (franja lateral … degradado caudal) van al final de la lista, en el orden de COLOR_GENOMA.md. La mutación «al alelo de al lado» usa ese orden; no hay un orden «por parecido» decidido para ellos."
+ },
+ {
+  "id": "alelos-propuestos",
+  "texto": "Alelos que no están en el documento y se han añadido al final de su gen como PROPUESTA pendiente del dueño (kit/ALELOS_NUEVOS.md): gen 25 «patas» (17 variantes de la ranura pata_tras: las patas traseras de anfibios (8), mamíferos con patas (6), reptiles (2) y galápagos (1)). Los demás que pedía FORMA_PLANOS.md, sección c (gen 20 «plumas» y «de tortuga»; gen 12 «pico de pato», «pico de espátula» y «pico ganchudo») no hacen falta: esas piezas llevan un alelo que ya existe."
+ },
+ {
+  "id": "gen18-0",
+  "texto": "Gen 18 (número de ojos): «Domina 2» y el alelo «0» existe; el tipo de ojo «ciego» (16) es otro gen. El motor los trata por separado."
+ },
+ {
+  "id": "gen1-herencia",
+  "texto": "Gen 1: «Aleatoria; solo entre planos cuyo cruce permite el tanque». El motor expresa una de las dos copias al 50 % (fija por individuo) y la compatibilidad del tanque se comprueba antes de cruzar."
+ },
+ {
+  "id": "partes-mandibula",
+  "texto": "«Partes por grupo», fila Mandíbula: «14: normal a faríngea doble» se lee como los siete primeros alelos del gen 14 (de normal a faríngea doble, ambos incluidos); los demás son las «bocas especiales» de la nota de debajo."
+ },
+ {
+  "id": "partes-aletas",
+  "texto": "«Partes por grupo», fila Aletas con radios: «22–26 y 28, salvo ausente» se aplica a los alelos «ausente» (22) y «ausentes» (25); los genes 24 y 26 no tienen alelo de ausencia."
+ },
+ {
+  "id": "pico-corneo-vt",
+  "texto": "Bocas especiales: «el pico también en tortugas, VT». El motor da «pico córneo» por ✓ en todo el grupo VT (aves incluidas), no solo en el plano tortuga."
+ },
+ {
+  "id": "piezas-a-mano",
+  "texto": "(Solo las piezas genéricas del catálogo; las de montaje declaran su alelo en kit/tools/derivar_planos.py, tabla ALELO_DOC.) Piezas cuyo alelo declarado no es un alelo de la tabla y se han asignado a mano (tabla A_MANO de generar_datos.mjs), sobre todo las extremidades del gen 29: extrem_brazo_ganchos («brazo_ganchos») → brazos con ganchos; extrem_brazo_ventosas_a («brazo_ventosas_a») → brazos con ventosas; extrem_brazo_ventosas_b («brazo_ventosas_b») → brazos con ventosas; extrem_brazo_ventosas_c («brazo_ventosas_c») → brazos con ventosas; extrem_pata_a («pata_a») → patas articuladas; extrem_pata_b («pata_b») → patas articuladas; extrem_pata_c («pata_c») → patas articuladas; extrem_pata_nadadora («pata_nadadora») → patas articuladas; extrem_pinza_cortadora («pinza_cortadora») → pinzas cortadoras; extrem_pinza_mantis («pinza_mantis») → pinzas trituradoras; extrem_pinza_menor («pinza_menor») → pinzas cortadoras; extrem_pinza_pistola («pinza_pistola») → pinzas asimétricas; extrem_pinza_trituradora («pinza_trituradora») → pinzas trituradoras; extrem_pinza_violinista («pinza_violinista») → pinzas asimétricas; extrem_pleopodo («pleopodo») → patas articuladas; extrem_tentaculo_fino («tentaculo_fino») → tentáculos; extrem_tentaculo_maza («tentaculo_maza») → tentáculos; escamas_grandes_koi («grandes_koi») → cicloides."
+ },
+ {
+  "id": "arq-sin-nominal",
+  "texto": "Arquetipos de cuerpo de pez sin alargamiento/compresión nominal en lab/js/catalogo.js (ARQ): cuerpo_pez_esturion_beluga. El motor usa [1, 1], igual que el Catálogo."
+ },
+ {
+  "id": "piezas-sin-alelo",
+  "texto": "23 piezas declaran un alelo que no está en la lista de su gen (ver datos/piezas.json → sinAlelo). El motor las guarda como variante sin alelo de la tabla («?:<pieza>»): no dominan, y la mutación las trata como el último alelo de la línea. Ejemplos: leviatan_pectoral («✦ leviatán», gen 24); leviatan_cola («✦ leviatán», gen 20); dientes_lobo («caninos y molares», gen 15); barb_esturion («barbillas de esturión», gen 31); barb_esturion_flecos («barbillas de esturión», gen 31); barb_peciolo («mentoniano», gen 31); adcue_estomago_distendido («estómago distendido», gen 37); adcue_placas_pedunculo («placas», gen 37); adcab_bisturi («bisturí», gen 36); artropodo_ojo_sesil («sésil», gen 16); extra_cupula_transparente («escudo cefálico», gen 27); extra_zanco_caudal («zanco», gen 27)…"
+ }
+]

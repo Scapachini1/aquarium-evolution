@@ -1,0 +1,1 @@
+{"name": "Aquarium: Evolution", "short_name": "Aquarium", "start_url": "app/juego/index.html", "scope": "./", "display": "fullscreen", "orientation": "landscape", "background_color": "#06141a", "theme_color": "#06141a", "icons": [{"src": "icono.png", "sizes": "512x512", "type": "image/png"}]}

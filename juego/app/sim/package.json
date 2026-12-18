@@ -1,0 +1,14 @@
+{
+  "name": "acuario-sim",
+  "version": "0.1.0",
+  "description": "Núcleo de simulación del Acuario: estado de la partida, reloj, ciclo de vida, reproducción en el tanque, catálogo vivo y tiempo sin la app. Sin dibujo y sin dependencias de ejecución (usa el motor de genes de ../motor).",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "compilar": "tsc -p .",
+    "probar": "node --test pruebas/*.test.mjs",
+    "todo": "npm run compilar && npm run probar"
+  },
+  "devDependencies": {}
+}

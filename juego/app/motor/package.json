@@ -1,0 +1,15 @@
+{
+  "name": "acuario-motor-genes",
+  "version": "0.1.0",
+  "description": "Motor de genes del Acuario: genoma, reproducción, expresión y puente con las fichas. Sin dependencias de ejecución.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "datos": "node herramientas/generar_datos.mjs",
+    "compilar": "tsc -p .",
+    "probar": "node --test pruebas/*.test.mjs",
+    "todo": "npm run datos && npm run compilar && npm run probar"
+  },
+  "devDependencies": { "typescript": ">=5.4" }
+}

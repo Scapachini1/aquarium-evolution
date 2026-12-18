@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<script>
+// versión web: las texturas van en WebP a media resolución, y todo lo descargado queda guardado para usarlo sin conexión
+(() => { const f = window.fetch.bind(window); window.fetch = (u, o) => { let s = String(u && u.url || u); if (/\/out\/.*\.png(\?|$)/.test(new URL(s, document.baseURI).pathname)) s = new URL(s, document.baseURI).href.replace(/\.png(\?.*)?$/, ".webp"); else return f(u, o); return f(s, o); };
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register(new URL("../sw.js", location.href)).catch(() => {});
+  for (const [rel, arch] of [["manifest", "manifest.webmanifest"], ["apple-touch-icon", "icono.png"]]) { const l = document.createElement("link"); l.rel = rel; l.href = new URL("../" + arch, location.href).href; document.head.append(l); } })();
+</script>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<meta charset="utf-8">
+
+<title>Laboratorio · Acuario</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="barra">
+  <div class="marca">
+    <span class="titulo">Laboratorio</span>
+    <span class="sub">acuario · editor de criaturas</span>
+  </div>
+  <nav id="vistas">
+    <button data-vista="criatura" class="activa">Criatura</button>
+    <button data-vista="galeria">Galería</button>
+    <button data-vista="piezas">Piezas</button>
+    <button data-vista="tanque">Tanque</button>
+    <button data-vista="cruce">Cruce</button>
+    <button data-vista="catalogo">Catálogo</button>
+  </nav>
+  <div class="tiempo">
+    <label title="Velocidad de la animación">Velocidad
+      <input id="velocidad" type="range" min="0" max="2.5" step="0.05" value="1">
+      <output id="velocidad-v">1.0×</output>
+    </label>
+    <button id="pausa" title="Pausa (barra espaciadora)">Pausa</button>
+  </div>
+</header>
+<main id="cuerpo">
+  <aside id="panel">
+    <button id="plegar" title="Plegar o desplegar el panel" aria-label="Plegar panel">‹</button>
+    <div id="panel-contenido"></div>
+  </aside>
+  <section id="escenario">
+    <canvas id="lienzo"></canvas>
+    <div id="rejilla" hidden></div>
+    <div id="detalle-barra" hidden>
+      <button id="volver">← Volver</button>
+      <span id="detalle-titulo"></span>
+      <button id="ver-datos" class="boton" title="Mostrar u ocultar los datos (JSON) de la pieza o criatura">Datos</button>
+    </div>
+    <pre id="detalle-info" hidden></pre>
+    <div id="tq-titulo" hidden></div>
+    <div id="tarjeta" hidden></div>
+    <div id="luz" title="Dirección de la luz: arrastra sobre el escenario"><i></i></div>
+    <div id="pista">arrastra para mover la luz · rueda para acercar</div>
+    <div id="cargando" hidden>cargando texturas…</div>
+    <div id="avisos"></div>
+  </section>
+</main>
+<noscript><p class="fallo">El Laboratorio necesita JavaScript.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

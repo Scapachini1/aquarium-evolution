@@ -1,0 +1,14 @@
+{
+  "name": "acuario",
+  "version": "0.1.0",
+  "description": "Acuario: primera versión jugable (app de escritorio)",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "abrir": "electron .",
+    "servir": "cd ../.. && python3 lab/servir.py 8796"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

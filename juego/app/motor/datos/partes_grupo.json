@@ -1,0 +1,365 @@
+{
+ "aviso": "Generado por herramientas/generar_datos.mjs. No editar a mano.",
+ "grupos": [
+  "VP",
+  "VT",
+  "AR",
+  "MO",
+  "GU",
+  "EQ",
+  "CN",
+  "TU",
+  "MI"
+ ],
+ "partes": [
+  {
+   "parte": "Aletas con radios",
+   "texto": "22–26 y 28, salvo ausente",
+   "selectores": [
+    {
+     "gen": 22,
+     "salvo": [
+      "ausente"
+     ]
+    },
+    {
+     "gen": 23
+    },
+    {
+     "gen": 24
+    },
+    {
+     "gen": 25,
+     "salvo": [
+      "ausentes"
+     ]
+    },
+    {
+     "gen": 26
+    },
+    {
+     "gen": 28
+    }
+   ],
+   "estado": {
+    "VP": "si",
+    "VT": "raro",
+    "AR": "fantasia",
+    "MO": "raro",
+    "GU": "fantasia",
+    "EQ": "fantasia",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Cola",
+   "texto": "20 salvo sin cola; 21",
+   "selectores": [
+    {
+     "gen": 20,
+     "salvo": [
+      "sin cola"
+     ]
+    },
+    {
+     "gen": 21
+    }
+   ],
+   "estado": {
+    "VP": "si",
+    "VT": "si",
+    "AR": "raro",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "fantasia",
+    "CN": "fantasia",
+    "TU": "raro",
+    "MI": "raro"
+   }
+  },
+  {
+   "parte": "Escamas o placas",
+   "texto": "33 salvo sin escamas",
+   "selectores": [
+    {
+     "gen": 33,
+     "salvo": [
+      "sin escamas"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "si",
+    "VT": "si",
+    "AR": "fantasia",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "raro",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Patas articuladas o pinzas",
+   "texto": "29: patas articuladas y pinzas",
+   "selectores": [
+    {
+     "gen": 29,
+     "solo": [
+      "patas articuladas",
+      "pinzas cortadoras",
+      "pinzas trituradoras",
+      "pinzas asimétricas"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "fantasia",
+    "VT": "raro",
+    "AR": "si",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "fantasia",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Tentáculos o brazos",
+   "texto": "9; 29: brazos y tentáculos",
+   "selectores": [
+    {
+     "gen": 9,
+     "salvo": [
+      "0"
+     ]
+    },
+    {
+     "gen": 29,
+     "solo": [
+      "brazos con ventosas",
+      "brazos con ganchos",
+      "tentáculos"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "raro",
+    "VT": "fantasia",
+    "AR": "raro",
+    "MO": "si",
+    "GU": "si",
+    "EQ": "si",
+    "CN": "si",
+    "TU": "fantasia",
+    "MI": "raro"
+   }
+  },
+  {
+   "parte": "Concha o caparazón",
+   "texto": "35 salvo ninguno",
+   "selectores": [
+    {
+     "gen": 35,
+     "salvo": [
+      "ninguno"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "raro",
+    "VT": "si",
+    "AR": "si",
+    "MO": "si",
+    "GU": "raro",
+    "EQ": "si",
+    "CN": "raro",
+    "TU": "fantasia",
+    "MI": "raro"
+   }
+  },
+  {
+   "parte": "Pelo o plumas",
+   "texto": "34: pelaje y plumas",
+   "selectores": [
+    {
+     "gen": 34,
+     "solo": [
+      "pelaje",
+      "plumas"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "fantasia",
+    "VT": "si",
+    "AR": "raro",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "fantasia",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Simetría radial",
+   "texto": "3: radial, birradial y pentarradial",
+   "selectores": [
+    {
+     "gen": 3,
+     "solo": [
+      "radial",
+      "birradial",
+      "pentarradial"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "fantasia",
+    "VT": "fantasia",
+    "AR": "fantasia",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "si",
+    "CN": "si",
+    "TU": "raro",
+    "MI": "si"
+   }
+  },
+  {
+   "parte": "Ojo de cámara",
+   "texto": "16: normal y cámara",
+   "selectores": [
+    {
+     "gen": 16,
+     "solo": [
+      "normal",
+      "cámara"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "si",
+    "VT": "si",
+    "AR": "fantasia",
+    "MO": "si",
+    "GU": "raro",
+    "EQ": "fantasia",
+    "CN": "raro",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Ojo compuesto",
+   "texto": "16: compuesto",
+   "selectores": [
+    {
+     "gen": 16,
+     "solo": [
+      "compuesto"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "fantasia",
+    "VT": "fantasia",
+    "AR": "si",
+    "MO": "fantasia",
+    "GU": "raro",
+    "EQ": "fantasia",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  },
+  {
+   "parte": "Mandíbula",
+   "texto": "14: normal a faríngea doble; 15 salvo ninguno",
+   "selectores": [
+    {
+     "gen": 14,
+     "solo": [
+      "normal",
+      "labios gruesos",
+      "protráctil",
+      "proyectable",
+      "desencajable",
+      "saco pelícano",
+      "faríngea doble"
+     ]
+    },
+    {
+     "gen": 15,
+     "salvo": [
+      "ninguno"
+     ]
+    }
+   ],
+   "estado": {
+    "VP": "si",
+    "VT": "si",
+    "AR": "raro",
+    "MO": "raro",
+    "GU": "raro",
+    "EQ": "raro",
+    "CN": "fantasia",
+    "TU": "fantasia",
+    "MI": "fantasia"
+   }
+  }
+ ],
+ "origen": {
+  "14": {
+   "ventosa": [
+    "VP",
+    "GU"
+   ],
+   "filtro de barbas": [
+    "VP",
+    "VT"
+   ],
+   "rádula": [
+    "MO"
+   ],
+   "pico córneo": [
+    "MO",
+    "VT"
+   ],
+   "linterna de Aristóteles": [
+    "EQ"
+   ],
+   "quelíceros": [
+    "AR"
+   ]
+  },
+  "27": {
+   "adiposa": [
+    "VP"
+   ],
+   "aletillas": [
+    "VP"
+   ],
+   "remos": [
+    "VT"
+   ],
+   "faldón": [
+    "MO"
+   ],
+   "lóbulos": [
+    "MO"
+   ],
+   "parapodios": [
+    "GU"
+   ],
+   "peines ciliares": [
+    "CN"
+   ]
+  }
+ }
+}

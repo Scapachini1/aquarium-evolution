@@ -1,0 +1,605 @@
+[
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd",
+  "nombre": "Tetra velo dorado",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd_albina",
+  "nombre": "Tetra velo dorado albino",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro",
+  "pigmento": "albino"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd_melanica",
+  "nombre": "Tetra velo dorado melánico",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro",
+  "pigmento": "melánico"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd_axantica",
+  "nombre": "Tetra velo dorado axántico",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro",
+  "pigmento": "axántico"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_abanico",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.2,
+  "id": "tvd_abanico",
+  "nombre": "Tetra velo dorado cola en abanico",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "kohaku+rayas horizontales",
+  "patron_d": 0.5,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd_kohaku",
+  "nombre": "Tetra velo dorado kohaku",
+  "base": [
+   0.96,
+   0.94,
+   0.9
+  ],
+  "second": [
+   0.92,
+   0.3,
+   0.1
+  ],
+  "fin": [
+   0.97,
+   0.9,
+   0.82
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "seed": 4,
+  "acabado": "metálico oro"
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_horquillada",
+  "dorsal": "dorsal_simple",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "franja lateral+ombré",
+  "patron_d": 0.3,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.9,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.5,
+  "cola_largo": 1.0,
+  "id": "tvd_g1",
+  "nombre": "Híbrido neón-betta",
+  "base": [
+   0.3,
+   0.42,
+   0.72
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.36,
+   0.5,
+   0.86
+  ],
+  "iris": [
+   0.8,
+   0.8,
+   0.85
+  ],
+  "_ejemplo": "Ficha inventada para el nodo G1 del linaje de ejemplo: cola horquillada y dorsal simple (dominantes), portador de velo, vela y metálico oro."
+ },
+ {
+  "cm": 5.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "franja lateral+ombré",
+  "patron_d": 0.3,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.46,
+   0.66
+  ],
+  "dorsal_alto": 0.55,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.7,
+  "cola_largo": 1.0,
+  "id": "tvd_g2",
+  "nombre": "Primer velo dorado",
+  "base": [
+   0.88,
+   0.62,
+   0.16
+  ],
+  "second": [
+   0.1,
+   0.72,
+   1.0
+  ],
+  "fin": [
+   0.96,
+   0.7,
+   0.24
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.4
+  ],
+  "acabado": "metálico oro",
+  "_ejemplo": "Ficha inventada para el nodo G2: velo y vela recesivos dobles (1 de cada 4 al cruzar dos híbridos G1) y metálico oro; aún con franja lateral y ombré."
+ },
+ {
+  "cm": 3.5,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_horquillada",
+  "dorsal": "dorsal_simple",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "terminal",
+  "cubierta": "escamas_cicloides",
+  "patron": "rayas horizontales",
+  "patron_d": 0.0,
+  "patron_c": 0.95,
+  "dorsal_u": [
+   0.48,
+   0.6
+  ],
+  "dorsal_alto": 1.0,
+  "anal_u": [
+   0.6,
+   0.8
+  ],
+  "aleta_extra": "extra_adiposa",
+  "ojo_escala": 1.3,
+  "belly": 0.6,
+  "spec": 0.45,
+  "cola_largo": 1.0,
+  "id": "neon",
+  "nombre": "Neón tetra",
+  "base": [
+   0.55,
+   0.62,
+   0.6
+  ],
+  "second": [
+   0.1,
+   0.75,
+   0.95
+  ],
+  "fin": [
+   0.85,
+   0.88,
+   0.9
+  ]
+ },
+ {
+  "cm": 6.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_velo",
+  "dorsal": "dorsal_vela",
+  "anal": "anal_larga",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_filamentos",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "superior",
+  "cubierta": "escamas_ctenoides",
+  "patron": "ombré",
+  "patron_d": 0.5,
+  "patron_c": 0.6,
+  "dorsal_u": [
+   0.55,
+   0.8
+  ],
+  "dorsal_alto": 0.7,
+  "anal_u": [
+   0.4,
+   0.96
+  ],
+  "ojo_escala": 1.3,
+  "belly": 0.1,
+  "spec": 0.5,
+  "cola_largo": 1.1,
+  "id": "betta",
+  "nombre": "Betta",
+  "anal_alto": 1.4,
+  "base": [
+   0.6,
+   0.06,
+   0.14
+  ],
+  "second": [
+   0.18,
+   0.28,
+   0.78
+  ],
+  "fin": [
+   0.75,
+   0.08,
+   0.2
+  ],
+  "iris": [
+   0.25,
+   0.1,
+   0.1
+  ]
+ },
+ {
+  "cm": 4.0,
+  "tanque": "T",
+  "plano": "pez",
+  "cuerpo": "cuerpo_pez_fusiforme",
+  "cola": "cola_abanico",
+  "dorsal": "dorsal_simple",
+  "anal": "anal_normal",
+  "pectoral": "pectoral_normales",
+  "pelvica": "pelvica_normales",
+  "ojo": "ojo_normal",
+  "boca": "boca_normal",
+  "boca_pos": "superior",
+  "cubierta": "escamas_cicloides",
+  "patron": "puntos",
+  "patron_d": 0.35,
+  "patron_c": 0.9,
+  "dorsal_u": [
+   0.5,
+   0.66
+  ],
+  "dorsal_alto": 1.3,
+  "anal_u": [
+   0.58,
+   0.68
+  ],
+  "ojo_escala": 1.3,
+  "belly": 0.55,
+  "spec": 0.45,
+  "cola_largo": 1.25,
+  "id": "guppy",
+  "nombre": "Guppy",
+  "anal_alto": 0.7,
+  "seed": 3,
+  "base": [
+   0.66,
+   0.64,
+   0.55
+  ],
+  "second": [
+   0.98,
+   0.48,
+   0.1
+  ],
+  "fin": [
+   0.95,
+   0.4,
+   0.18
+  ],
+  "iris": [
+   0.85,
+   0.75,
+   0.35
+  ]
+ }
+]

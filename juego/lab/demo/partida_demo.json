@@ -1,0 +1,5192 @@
+{
+ "_aviso": "PARTIDA DE EJEMPLO generada por lab/demo/generar_partida.py. El juego aún no existe: qué está descubierto, eclosiones, fechas, generaciones, variantes, océano, legendarios, linajes, alelos, notas y pistas son inventados para probar la maqueta del Catálogo. Lo real es la lista de especies de cada tanque y el aspecto de cada criatura, que salen de su ficha (out/catalogo.json, kit/especies) o de lab/demo/familia_tvd.json. Las crías no traen tipo ni madre: los calcula la maqueta con la regla de rasgos clave. Modelo en kit/CATALOGO.md.",
+ "version": 3,
+ "hoy": "2026-05-10",
+ "inicio": "2026-02-14",
+ "fichas_extra": [
+  "demo/familia_tvd.json"
+ ],
+ "rasgos_clave": {
+  "_nota": "Regla de clasificación (kit/CATALOGO.md). Por decisión del dueño se añaden 2, 16, 22 y 36 a los del documento.",
+  "genes": [
+   1,
+   2,
+   4,
+   5,
+   16,
+   20,
+   22,
+   36,
+   41,
+   47
+  ],
+  "evolutivos": [
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "tamano_factor": 1.5,
+  "banda_proporcion": 0.2,
+  "banda_tono": 60,
+  "minimo_especie": 2,
+  "generaciones": 3
+ },
+ "planos": {
+  "pez": {
+   "latentes": {
+    "7": "0",
+    "8": "0",
+    "9": "0",
+    "29": "ninguna",
+    "35": "ninguno",
+    "39": "ninguno"
+   }
+  }
+ },
+ "tanques": {
+  "1": {
+   "abierto": "2026-02-14",
+   "invitadas": [
+    {
+     "criatura": "tetra_cardenal",
+     "vivas": 4,
+     "desde": "2026-04-03"
+    },
+    {
+     "criatura": "galaxia_violeta",
+     "vivas": 2,
+     "desde": "2026-04-20"
+    },
+    {
+     "criatura": "otocinclus",
+     "vivas": 1,
+     "desde": "2026-04-26"
+    }
+   ]
+  },
+  "3": {
+   "abierto": "2026-02-24"
+  },
+  "6": {
+   "abierto": "2026-03-03",
+   "invitadas": [
+    {
+     "criatura": "pez_cebra",
+     "vivas": 3,
+     "desde": "2026-03-15"
+    },
+    {
+     "criatura": "guppy",
+     "vivas": 2,
+     "desde": "2026-04-02"
+    }
+   ]
+  },
+  "9": {
+   "abierto": "2026-03-10",
+   "invitadas": [
+    {
+     "criatura": "pez_payaso",
+     "vivas": 1,
+     "desde": "2026-03-30"
+    },
+    {
+     "criatura": "almeja_tridacna",
+     "vivas": 2,
+     "desde": "2026-04-11"
+    },
+    {
+     "criatura": "pez_mandarin",
+     "vivas": 2,
+     "desde": "2026-04-19"
+    }
+   ]
+  },
+  "2": {
+   "abierto": "2026-03-01",
+   "invitadas": [
+    {
+     "criatura": "neon_tetra_paracheirodon",
+     "vivas": 3,
+     "desde": "2026-03-09"
+    },
+    {
+     "criatura": "coridora_bronce",
+     "vivas": 2,
+     "desde": "2026-03-21"
+    }
+   ]
+  },
+  "8": {
+   "abierto": "2026-03-18",
+   "invitadas": [
+    {
+     "criatura": "cirujano_amarillo",
+     "vivas": 2,
+     "desde": "2026-03-27"
+    },
+    {
+     "criatura": "estrella_azul_linckia",
+     "vivas": 1,
+     "desde": "2026-04-08"
+    }
+   ]
+  },
+  "13": {
+   "abierto": "2026-03-28",
+   "invitadas": [
+    {
+     "criatura": "pez_leon_rojo",
+     "vivas": 1,
+     "desde": "2026-04-14"
+    }
+   ]
+  },
+  "14": {
+   "abierto": "2026-04-05",
+   "invitadas": [
+    {
+     "criatura": "medusa_de_cristal",
+     "vivas": 2,
+     "desde": "2026-05-01"
+    }
+   ]
+  },
+  "5": {
+   "abierto": "2026-04-10"
+  },
+  "21": {
+   "abierto": "2026-04-18"
+  },
+  "29": {
+   "abierto": "2026-04-25",
+   "invitadas": [
+    {
+     "criatura": "medusa_atolla",
+     "vivas": 1,
+     "desde": "2026-04-29"
+    }
+   ]
+  },
+  "F1": {
+   "abierto": "2026-04-28",
+   "invitadas": [
+    {
+     "criatura": "cangrejo_vampiro",
+     "vivas": 2,
+     "desde": "2026-05-03"
+    },
+    {
+     "criatura": "cangrejo_azul_malawi",
+     "vivas": 1,
+     "desde": "2026-05-05"
+    }
+   ]
+  },
+  "12": {
+   "abierto": "2026-05-02"
+  },
+  "F2": {
+   "abierto": "2026-05-06"
+  },
+  "F3": {
+   "abierto": "2026-04-12",
+   "invitadas": [
+    {
+     "criatura": "tiburon_ballena",
+     "vivas": 1,
+     "desde": "2026-04-12"
+    },
+    {
+     "criatura": "pez_linterna_punteado",
+     "vivas": 3,
+     "desde": "2026-04-12"
+    },
+    {
+     "criatura": "disco_symphysodon",
+     "vivas": 1,
+     "desde": "2026-04-13"
+    },
+    {
+     "criatura": "pez_payaso",
+     "vivas": 2,
+     "desde": "2026-04-13"
+    },
+    {
+     "criatura": "tvd",
+     "vivas": 2,
+     "desde": "2026-04-22"
+    },
+    {
+     "criatura": "gamba_cherry",
+     "vivas": 3,
+     "desde": "2026-04-30"
+    },
+    {
+     "criatura": "medusa_atolla",
+     "vivas": 1,
+     "desde": "2026-05-08"
+    }
+   ]
+  }
+ },
+ "criaturas": [
+  {
+   "id": "neon_tetra_paracheirodon",
+   "ficha": "neon_tetra_paracheirodon",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 112,
+    "vivas": 9,
+    "oceano": 103
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 5,
+   "notas": "Banco apretado a media agua; de noche la franja azul se apaga. Las crías salen transparentes y a los dos días ya llevan la franja.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Sin franja?"
+    }
+   ],
+   "genoma": {
+    "46": [
+     "normal",
+     "albino"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    46,
+    47,
+    41,
+    33
+   ]
+  },
+  {
+   "id": "neon_tetra_paracheirodon~albina",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Neón albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 1,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-30",
+   "generacion_max": 4,
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "neon_tetra_paracheirodon~melanica",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Neón melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-11",
+   "generacion_max": 5,
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "neon_tetra_paracheirodon~velo",
+   "base": "neon_tetra_paracheirodon",
+   "deriva": {
+    "cola": "cola_velo",
+    "cola_largo": 1.2
+   },
+   "nombre": "Neón de velo",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 3,
+   "genoma": {
+    "20": [
+     "velo",
+     "velo"
+    ]
+   },
+   "nota": "Cola de velo del betta. 3 eclosiones."
+  },
+  {
+   "id": "guppy",
+   "ficha": "guppy",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 86,
+    "vivas": 6,
+    "oceano": 80
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 7,
+   "notas": "Los machos se pasan el día desplegando la cola delante de las hembras. Crías vivas: no hay que hacer nada.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Metálico?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Con dálmata?"
+    }
+   ]
+  },
+  {
+   "id": "guppy~albina",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Guppy albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 1,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-03-02",
+   "generacion_max": 5,
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "guppy~delta",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_delta"
+   },
+   "nombre": "Guppy delta",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 2,
+    "oceano": 7
+   },
+   "primera_eclosion": "2026-02-26",
+   "generacion_max": 6,
+   "nota": "Cola en delta. 9 eclosiones."
+  },
+  {
+   "id": "guppy~lira",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_lira"
+   },
+   "nombre": "Guppy lira",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 0,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-03-21",
+   "generacion_max": 6,
+   "nota": "Cola de lira. 4 eclosiones."
+  },
+  {
+   "id": "guppy~melanica",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Guppy melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 7,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "guppy~xantica",
+   "base": "guppy",
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Guppy xántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-20",
+   "generacion_max": 7,
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "guppy~espada",
+   "base": "guppy",
+   "deriva": {
+    "cola": "cola_espada"
+   },
+   "nombre": "Guppy espada",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-06",
+   "generacion_max": 7,
+   "nota": "Cola de espada. 1 eclosión."
+  },
+  {
+   "id": "platy",
+   "ficha": "platy",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 54,
+    "vivas": 5,
+    "oceano": 49
+   },
+   "primera_eclosion": "2026-02-15",
+   "generacion_max": 5,
+   "notas": "Tranquilo, siempre picoteando las hojas.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Mickey?"
+    },
+    {
+     "hueco": true,
+     "gen": 20,
+     "pista": "¿Con velo?"
+    }
+   ]
+  },
+  {
+   "id": "platy~albina",
+   "base": "platy",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Platy albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 4,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "cola_de_espada",
+   "ficha": "cola_de_espada",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 33,
+    "vivas": 3,
+    "oceano": 30
+   },
+   "primera_eclosion": "2026-02-18",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Con bandas?"
+    }
+   ]
+  },
+  {
+   "id": "coridora_bronce",
+   "ficha": "coridora_bronce",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 27,
+    "vivas": 6,
+    "oceano": 21
+   },
+   "primera_eclosion": "2026-02-20",
+   "generacion_max": 3,
+   "notas": "Van en grupo removiendo la arena con los barbillones. De vez en cuando sube una a respirar.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Melánica?"
+    }
+   ]
+  },
+  {
+   "id": "coridora_bronce~albina",
+   "base": "coridora_bronce",
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Coridora albina",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-14",
+   "generacion_max": 3,
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "ramirezi",
+   "ficha": "ramirezi",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 12,
+    "vivas": 2,
+    "oceano": 10
+   },
+   "primera_eclosion": "2026-03-04",
+   "generacion_max": 2,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorado?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Más azul?"
+    }
+   ]
+  },
+  {
+   "id": "betta_splendens",
+   "ficha": "betta_splendens",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 41,
+    "vivas": 3,
+    "oceano": 38
+   },
+   "primera_eclosion": "2026-02-16",
+   "generacion_max": 4,
+   "notas": "Un solo macho por tanque o hay pelea. Hace nidos de burbujas bajo las hojas flotantes y respira aire de la superficie.",
+   "genoma": {
+    "19": [
+     "laberinto",
+     "branquias"
+    ],
+    "45": [
+     "mate",
+     "metálico oro"
+    ],
+    "88": [
+     "nido de burbujas",
+     "nido de burbujas"
+    ]
+   },
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Koi?"
+    },
+    {
+     "hueco": true,
+     "gen": 20,
+     "pista": "¿Cola doble?"
+    }
+   ],
+   "destacados": [
+    20,
+    22,
+    45,
+    47,
+    41,
+    19
+   ]
+  },
+  {
+   "id": "betta_splendens~plakat",
+   "base": "betta_splendens",
+   "deriva": {
+    "cola": "cola_plakat",
+    "cola_largo": 0.9
+   },
+   "nombre": "Betta plakat",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-03-08",
+   "generacion_max": 3,
+   "nota": "Cola corta. 6 eclosiones."
+  },
+  {
+   "id": "betta_splendens~media_luna",
+   "base": "betta_splendens",
+   "deriva": {
+    "cola": "cola_media_luna"
+   },
+   "nombre": "Betta media luna",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-25",
+   "generacion_max": 4,
+   "nota": "Cola en media luna. 3 eclosiones."
+  },
+  {
+   "id": "betta_splendens~melanica",
+   "base": "betta_splendens",
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Betta melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-09",
+   "generacion_max": 4,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "betta_splendens~axantica",
+   "base": "betta_splendens",
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Betta axántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 4,
+   "nota": "Sin rojo. 1 eclosión."
+  },
+  {
+   "id": "pez_cebra",
+   "ficha": "pez_cebra",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 48,
+    "vivas": 7,
+    "oceano": 41
+   },
+   "primera_eclosion": "2026-02-14",
+   "generacion_max": 6,
+   "notas": "No para quieto. Pone muchísimos huevos y se los come si no hay plantas.",
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 47,
+     "pista": "¿Leopardo?"
+    }
+   ]
+  },
+  {
+   "id": "pez_cebra~velo",
+   "base": "pez_cebra",
+   "deriva": {
+    "cola": "cola_velo",
+    "fin_scale": 1.4
+   },
+   "nombre": "Cebra de velo",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 5,
+   "nota": "Aletas largas. 5 eclosiones."
+  },
+  {
+   "id": "pez_cebra~leucistica",
+   "base": "pez_cebra",
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Cebra leucística",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-23",
+   "generacion_max": 6,
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "barbo_cereza",
+   "ficha": "barbo_cereza",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 20,
+    "vivas": 4,
+    "oceano": 16
+   },
+   "primera_eclosion": "2026-02-22",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    }
+   ]
+  },
+  {
+   "id": "gurami_perla",
+   "ficha": "gurami_perla",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": false,
+   "pista": "Especie base del tanque"
+  },
+  {
+   "id": "ancistrus",
+   "ficha": "ancistrus",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": false,
+   "pista": "Se la ha visto en el tanque 2"
+  },
+  {
+   "id": "kuhli",
+   "ficha": "kuhli",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": false,
+   "pista": "Pista: solo sale de noche; crúzala de noche"
+  },
+  {
+   "id": "caracol_manzana",
+   "ficha": "caracol_manzana",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": false,
+   "pista": "Llega escondido entre las plantas nuevas"
+  },
+  {
+   "id": "gamba_amano",
+   "ficha": "gamba_amano",
+   "tipo": "especie_base",
+   "tanque": "1",
+   "descubierta": false,
+   "pista": "Especie base del tanque"
+  },
+  {
+   "id": "tvd",
+   "ficha": "tvd",
+   "tipo": "cria",
+   "tanque": "1",
+   "numero": 501,
+   "nombre": "Tetra velo dorado",
+   "cientifico": "Paracheirodon velifera",
+   "descubierta": true,
+   "estrella": true,
+   "reconocida": {
+    "generacion": 5,
+    "fecha": "2026-04-21"
+   },
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 4,
+    "oceano": 33
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 6,
+   "progenitores": [
+    "neon_tetra_paracheirodon",
+    "betta_splendens"
+   ],
+   "linaje": "tvd",
+   "notas": "La franja azul viene del neón; el velo, del betta, pero se escondió una generación: los híbridos nacieron con cola horquillada y lo trajeron de vuelta al cruzarlos entre sí. El brillo dorado salió de dos portadoras del betta.",
+   "rasgos": [
+    "respira aire",
+    "cardumen",
+    "nido de burbujas",
+    "metálico oro"
+   ],
+   "origen_cromosomas": [
+    "neón",
+    "neón",
+    "betta",
+    "neón",
+    "mezcla",
+    "mezcla",
+    "betta",
+    "neón",
+    "betta"
+   ],
+   "genoma": {
+    "19": [
+     "branquias",
+     "laberinto"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "22": [
+     "vela",
+     "vela"
+    ],
+    "41": [
+     "36°",
+     "40°"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ],
+    "46": [
+     "normal",
+     "albino"
+    ],
+    "47": [
+     "rayas horizontales",
+     "rayas horizontales"
+    ],
+    "67": [
+     "cardumen",
+     "cardumen"
+    ],
+    "88": [
+     "nido de burbujas",
+     "huevos dispersos"
+    ],
+    "95": [
+     "respirar aire",
+     "ninguna"
+    ]
+   },
+   "mutaciones": [
+    {
+     "gen": 47,
+     "generacion": "G3",
+     "nota": "franja lateral → rayas horizontales en una copia; fijada en las dos en G5"
+    }
+   ],
+   "destacados": [
+    20,
+    22,
+    45,
+    46,
+    47,
+    41
+   ],
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    },
+    {
+     "hueco": true,
+     "gen": 51,
+     "pista": "¿Con luz propia?"
+    }
+   ],
+   "generaciones_estables": 4,
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 12,
+    "probabilidad": "1 de 16 (velo y vela dobles al cruzar dos híbridos)"
+   }
+  },
+  {
+   "id": "tvd_albina",
+   "ficha": "tvd_albina",
+   "nombre": "Tetra velo dorado albino",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-05-03",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "notas": "Ojos rojos; la franja se queda en un rosa pálido.",
+   "nota": "Recesiva: dos portadoras. 3 eclosiones."
+  },
+  {
+   "id": "tvd_melanica",
+   "ficha": "tvd_melanica",
+   "nombre": "Tetra velo dorado melánico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-04",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "tvd_axantica",
+   "ficha": "tvd_axantica",
+   "nombre": "Tetra velo dorado axántico",
+   "tipo": "cria",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Sin amarillo. 1 eclosión."
+  },
+  {
+   "id": "tvd_abanico",
+   "ficha": "tvd_abanico",
+   "tipo": "cria",
+   "tanque": "1",
+   "nombre": "Tetra velo dorado cola en abanico",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-04-30",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "guppy"
+   ],
+   "notas": "Salió de cruzar un tetra velo dorado con un guppy y volver a cruzar las crías con tetras: queda todo igual salvo la cola, en abanico.",
+   "genoma": {
+    "20": [
+     "abanico",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Retrocruce con un guppy. 6 eclosiones."
+  },
+  {
+   "id": "tvd_kohaku",
+   "ficha": "tvd_kohaku",
+   "tipo": "cria",
+   "tanque": "1",
+   "nombre": "Tetra velo dorado kohaku",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 2,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-03",
+   "generacion_max": 6,
+   "progenitores": [
+    "tvd",
+    "tvd"
+   ],
+   "linaje": "tvd",
+   "notas": "Manchas rojas sobre blanco encima de las rayas, como un koi en pequeño. Solo cambia el patrón: es variante, no especie.",
+   "genoma": {
+    "47": [
+     "kohaku",
+     "rayas horizontales"
+    ],
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "mutaciones": [
+    {
+     "gen": 47,
+     "generacion": "G6",
+     "nota": "rayas horizontales → kohaku en una copia (codominante: se ven las dos)"
+    }
+   ],
+   "nota": "Mutación del patrón. 2 eclosiones."
+  },
+  {
+   "id": "tvd_g1",
+   "ficha": "tvd_g1",
+   "nombre": "Híbrido neón-betta",
+   "tipo": "individuo",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 0,
+    "oceano": 8
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 1,
+   "progenitores": [
+    "neon_tetra_paracheirodon",
+    "betta_splendens"
+   ],
+   "linaje": "tvd",
+   "notas": "Cola horquillada y dorsal simple: el velo y la vela del betta no se ven, pero los lleva. De ocho crías se quedaron dos.",
+   "genoma": {
+    "20": [
+     "horquillada",
+     "velo"
+    ],
+    "22": [
+     "simple",
+     "vela"
+    ],
+    "45": [
+     "mate",
+     "metálico oro"
+    ],
+    "46": [
+     "normal",
+     "albino"
+    ],
+    "47": [
+     "franja lateral",
+     "ombré"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    45,
+    46,
+    47,
+    41
+   ],
+   "origen_cromosomas": [
+    "neón",
+    "neón",
+    "mezcla",
+    "neón",
+    "mezcla",
+    "mezcla",
+    "betta",
+    "neón",
+    "betta"
+   ]
+  },
+  {
+   "id": "tvd_g2",
+   "ficha": "tvd_g2",
+   "nombre": "Primer velo dorado",
+   "tipo": "individuo",
+   "tanque": "1",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 0,
+    "oceano": 9
+   },
+   "primera_eclosion": "2026-03-26",
+   "generacion_max": 2,
+   "progenitores": [
+    "tvd_g1",
+    "tvd_g1"
+   ],
+   "linaje": "tvd",
+   "notas": "Al cruzar los dos híbridos, 2 de 9 crías sacaron velo y vela (los dos recesivos dobles) y una de ellas, además, el dorado metálico.",
+   "genoma": {
+    "20": [
+     "velo",
+     "velo"
+    ],
+    "22": [
+     "vela",
+     "vela"
+    ],
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ],
+    "47": [
+     "franja lateral",
+     "ombré"
+    ]
+   },
+   "destacados": [
+    20,
+    22,
+    45,
+    47
+   ]
+  },
+  {
+   "id": "mbuna_cebra",
+   "ficha": "mbuna_cebra",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 28,
+    "vivas": 3,
+    "oceano": 25
+   },
+   "primera_eclosion": "2026-02-24",
+   "generacion_max": 6,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "mbuna_cebra~axantico",
+   "base": "mbuna_cebra",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-26",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Mbuna cebra axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "mbuna_cebra~xantico",
+   "base": "mbuna_cebra",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-03-08",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Mbuna cebra xántica",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "demasoni",
+   "ficha": "demasoni",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 36,
+    "vivas": 5,
+    "oceano": 31
+   },
+   "primera_eclosion": "2026-03-05",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    },
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "labidochromis_amarillo",
+   "ficha": "labidochromis_amarillo",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 41,
+    "vivas": 8,
+    "oceano": 33
+   },
+   "primera_eclosion": "2026-02-25",
+   "generacion_max": 6,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    },
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    }
+   ]
+  },
+  {
+   "id": "labidochromis_amarillo~albino",
+   "base": "labidochromis_amarillo",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-29",
+   "generacion_max": 6,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Labidochromis amarillo albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "labidochromis_amarillo~media_luna",
+   "base": "labidochromis_amarillo",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-08",
+   "generacion_max": 6,
+   "deriva": {
+    "cola": "cola_media_luna"
+   },
+   "nombre": "Labidochromis amarillo media luna",
+   "genoma": {
+    "20": [
+     "media luna",
+     "media luna"
+    ]
+   },
+   "nota": "Cola media luna. 3 eclosiones."
+  },
+  {
+   "id": "melanochromis_dorado",
+   "ficha": "melanochromis_dorado",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 42,
+    "vivas": 5,
+    "oceano": 37
+   },
+   "primera_eclosion": "2026-03-01",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    },
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "melanochromis_dorado~xantico",
+   "base": "melanochromis_dorado",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-15",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Melanochromis dorado xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "aulonocara",
+   "ficha": "aulonocara",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 34,
+    "vivas": 6,
+    "oceano": 28
+   },
+   "primera_eclosion": "2026-03-01",
+   "generacion_max": 4
+  },
+  {
+   "id": "aulonocara~melanico",
+   "base": "aulonocara",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-18",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Aulonocara melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "livingstoni",
+   "ficha": "livingstoni",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 24,
+    "vivas": 7,
+    "oceano": 17
+   },
+   "primera_eclosion": "2026-03-01",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Plateada?"
+    }
+   ]
+  },
+  {
+   "id": "livingstoni~melanico",
+   "base": "livingstoni",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-31",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Livingstoni melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "livingstoni~lira",
+   "base": "livingstoni",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 0,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-15",
+   "generacion_max": 5,
+   "deriva": {
+    "cola": "cola_lira"
+   },
+   "nombre": "Livingstoni lira",
+   "genoma": {
+    "20": [
+     "lira",
+     "lira"
+    ]
+   },
+   "nota": "Cola lira. 6 eclosiones."
+  },
+  {
+   "id": "compressiceps",
+   "ficha": "compressiceps",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 29,
+    "vivas": 9,
+    "oceano": 20
+   },
+   "primera_eclosion": "2026-02-25",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "compressiceps~xantico",
+   "base": "compressiceps",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-03-16",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Compressiceps xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "cyrtocara",
+   "ficha": "cyrtocara",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 40,
+    "vivas": 6,
+    "oceano": 34
+   },
+   "primera_eclosion": "2026-03-04",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Plateada?"
+    }
+   ]
+  },
+  {
+   "id": "cyrtocara~leucistico",
+   "base": "cyrtocara",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-30",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Cyrtocara leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "synodontis_malawi",
+   "ficha": "synodontis_malawi",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 29,
+    "vivas": 7,
+    "oceano": 22
+   },
+   "primera_eclosion": "2026-02-26",
+   "generacion_max": 6,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    }
+   ]
+  },
+  {
+   "id": "synodontis_malawi~axantico",
+   "base": "synodontis_malawi",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-10",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Synodontis de Malawi axántico",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "cangrejo_azul_malawi",
+   "ficha": "cangrejo_azul_malawi",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 30,
+    "vivas": 2,
+    "oceano": 28
+   },
+   "primera_eclosion": "2026-03-03",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    }
+   ]
+  },
+  {
+   "id": "cangrejo_azul_malawi~xantico",
+   "base": "cangrejo_azul_malawi",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-03",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Cangrejo azul de Malawi xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "cangrejo_azul_malawi~axantico",
+   "base": "cangrejo_azul_malawi",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 0,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Cangrejo azul de Malawi axántico",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "caracol_lanistes",
+   "ficha": "caracol_lanistes",
+   "tipo": "especie_base",
+   "tanque": "3",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 46,
+    "vivas": 1,
+    "oceano": 45
+   },
+   "primera_eclosion": "2026-02-27",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    }
+   ]
+  },
+  {
+   "id": "caracol_lanistes~albino",
+   "base": "caracol_lanistes",
+   "tipo": "cria",
+   "tanque": "3",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-13",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Caracol Lanistes albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "rasbora_mosquito",
+   "ficha": "rasbora_mosquito",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 83,
+    "vivas": 9,
+    "oceano": 74
+   },
+   "primera_eclosion": "2026-03-05",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Melánica?"
+    }
+   ]
+  },
+  {
+   "id": "rasbora_mosquito~axantico",
+   "base": "rasbora_mosquito",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 2,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-05-09",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Rasbora mosquito axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "danio_galaxia",
+   "ficha": "danio_galaxia",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 46,
+    "vivas": 4,
+    "oceano": 42
+   },
+   "primera_eclosion": "2026-03-10",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    }
+   ]
+  },
+  {
+   "id": "tetra_ember",
+   "ficha": "tetra_ember",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 71,
+    "vivas": 4,
+    "oceano": 67
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Melánica?"
+    }
+   ]
+  },
+  {
+   "id": "tetra_ember~leucistico",
+   "base": "tetra_ember",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 0,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Tetra ember leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "tetra_ember~metalico_oro",
+   "base": "tetra_ember",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-03-25",
+   "generacion_max": 5,
+   "deriva": {
+    "acabado": "metálico oro"
+   },
+   "nombre": "Tetra ember dorado",
+   "genoma": {
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Acabado metálico oro, recesivo. 3 eclosiones."
+  },
+  {
+   "id": "arcoiris_ojos_azules",
+   "ficha": "arcoiris_ojos_azules",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 59,
+    "vivas": 1,
+    "oceano": 58
+   },
+   "primera_eclosion": "2026-03-08",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Plateada?"
+    }
+   ]
+  },
+  {
+   "id": "arcoiris_ojos_azules~leucistico",
+   "base": "arcoiris_ojos_azules",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-22",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Arcoíris de ojos azules leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "otocinclus",
+   "ficha": "otocinclus",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 69,
+    "vivas": 2,
+    "oceano": 67
+   },
+   "primera_eclosion": "2026-03-08",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Axántica?"
+    }
+   ]
+  },
+  {
+   "id": "otocinclus~leucistico",
+   "base": "otocinclus",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-24",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Otocinclus leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "pez_globo_enano",
+   "ficha": "pez_globo_enano",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 44,
+    "vivas": 9,
+    "oceano": 35
+   },
+   "primera_eclosion": "2026-03-05",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Nacarada?"
+    }
+   ]
+  },
+  {
+   "id": "pez_globo_enano~leucistico",
+   "base": "pez_globo_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Pez globo enano leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "pez_globo_enano~metalico_oro",
+   "base": "pez_globo_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 2,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-03-29",
+   "generacion_max": 4,
+   "deriva": {
+    "acabado": "metálico oro"
+   },
+   "nombre": "Pez globo enano dorado",
+   "genoma": {
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Acabado metálico oro, recesivo. 6 eclosiones."
+  },
+  {
+   "id": "pez_globo_enano~melanico",
+   "base": "pez_globo_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-17",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Pez globo enano melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "gamba_cherry",
+   "ficha": "gamba_cherry",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 59,
+    "vivas": 9,
+    "oceano": 50
+   },
+   "primera_eclosion": "2026-03-10",
+   "generacion_max": 5
+  },
+  {
+   "id": "gamba_cristal_roja",
+   "ficha": "gamba_cristal_roja",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 7,
+    "oceano": 30
+   },
+   "primera_eclosion": "2026-03-11",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    }
+   ]
+  },
+  {
+   "id": "gamba_cristal_roja~axantico",
+   "base": "gamba_cristal_roja",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-05-08",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Gamba cristal roja axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "gamba_bambu",
+   "ficha": "gamba_bambu",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 38,
+    "vivas": 8,
+    "oceano": 30
+   },
+   "primera_eclosion": "2026-03-10",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Albina?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    }
+   ]
+  },
+  {
+   "id": "cangrejo_de_rio_enano",
+   "ficha": "cangrejo_de_rio_enano",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 43,
+    "vivas": 3,
+    "oceano": 40
+   },
+   "primera_eclosion": "2026-03-05",
+   "generacion_max": 5
+  },
+  {
+   "id": "cangrejo_de_rio_enano~melanico",
+   "base": "cangrejo_de_rio_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 1,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-09",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Cangrejo de río enano melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "cangrejo_de_rio_enano~leucistico",
+   "base": "cangrejo_de_rio_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-25",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Cangrejo de río enano leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "cangrejo_de_rio_enano~metalico_oro",
+   "base": "cangrejo_de_rio_enano",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 5,
+   "deriva": {
+    "acabado": "metálico oro"
+   },
+   "nombre": "Cangrejo de río enano dorado",
+   "genoma": {
+    "45": [
+     "metálico oro",
+     "metálico oro"
+    ]
+   },
+   "nota": "Acabado metálico oro, recesivo. 5 eclosiones."
+  },
+  {
+   "id": "caracol_planorbis",
+   "ficha": "caracol_planorbis",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 51,
+    "vivas": 8,
+    "oceano": 43
+   },
+   "primera_eclosion": "2026-03-03",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Xántica?"
+    }
+   ]
+  },
+  {
+   "id": "caracol_planorbis~eritristico",
+   "base": "caracol_planorbis",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 1,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-16",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "eritrístico"
+   },
+   "nombre": "Caracol planorbis eritrístico",
+   "genoma": {
+    "46": [
+     "eritrístico",
+     "eritrístico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "hidra",
+   "ficha": "hidra",
+   "tipo": "especie_base",
+   "tanque": "6",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 54,
+    "vivas": 6,
+    "oceano": 48
+   },
+   "primera_eclosion": "2026-03-09",
+   "generacion_max": 4,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    },
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    }
+   ]
+  },
+  {
+   "id": "hidra~eritristico",
+   "base": "hidra",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-03-26",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "eritrístico"
+   },
+   "nombre": "Hidra eritrística",
+   "genoma": {
+    "46": [
+     "eritrístico",
+     "eritrístico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "hidra~axantico",
+   "base": "hidra",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Hidra axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "cirujano_azul",
+   "ficha": "cirujano_azul",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 16,
+    "vivas": 3,
+    "oceano": 13
+   },
+   "primera_eclosion": "2026-03-13",
+   "generacion_max": 1
+  },
+  {
+   "id": "cirujano_azul~xantico",
+   "base": "cirujano_azul",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-08",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Cirujano azul xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "cirujano_amarillo",
+   "ficha": "cirujano_amarillo",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 32,
+    "vivas": 9,
+    "oceano": 23
+   },
+   "primera_eclosion": "2026-03-17",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    }
+   ]
+  },
+  {
+   "id": "cirujano_amarillo~albino",
+   "base": "cirujano_amarillo",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-08",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Cirujano amarillo albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "angel_emperador",
+   "ficha": "angel_emperador",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 15,
+    "vivas": 1,
+    "oceano": 14
+   },
+   "primera_eclosion": "2026-03-18",
+   "generacion_max": 1,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Nacarada?"
+    }
+   ]
+  },
+  {
+   "id": "angel_emperador~axantico",
+   "base": "angel_emperador",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 2,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-13",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Ángel emperador axántico",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "ballesta_picasso",
+   "ficha": "ballesta_picasso",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 15,
+    "vivas": 1,
+    "oceano": 14
+   },
+   "primera_eclosion": "2026-03-10",
+   "generacion_max": 2,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Leucística?"
+    }
+   ]
+  },
+  {
+   "id": "ballesta_picasso~axantico",
+   "base": "ballesta_picasso",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-11",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Ballesta Picasso axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "ballesta_picasso~pastel",
+   "base": "ballesta_picasso",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-22",
+   "generacion_max": 2,
+   "deriva": {
+    "acabado": "pastel"
+   },
+   "nombre": "Ballesta Picasso pastel",
+   "genoma": {
+    "45": [
+     "pastel",
+     "pastel"
+    ]
+   },
+   "nota": "Acabado pastel, recesivo. 3 eclosiones."
+  },
+  {
+   "id": "pez_leon_rojo",
+   "ficha": "pez_leon_rojo",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 2,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-03-15",
+   "generacion_max": 1
+  },
+  {
+   "id": "pez_leon_rojo~xantico",
+   "base": "pez_leon_rojo",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-21",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Pez león xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "pez_cofre_amarillo",
+   "ficha": "pez_cofre_amarillo",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "idolo_moro",
+   "ficha": "idolo_moro",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 4,
+    "oceano": 33
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 3,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "idolo_moro~melanico",
+   "base": "idolo_moro",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 2,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-12",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Ídolo moro melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "idolo_moro~nacarado",
+   "base": "idolo_moro",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-04-27",
+   "generacion_max": 2,
+   "deriva": {
+    "acabado": "nacarado"
+   },
+   "nombre": "Ídolo moro nacarado",
+   "genoma": {
+    "45": [
+     "nacarado",
+     "nacarado"
+    ]
+   },
+   "nota": "Acabado nacarado, recesivo. 6 eclosiones."
+  },
+  {
+   "id": "pez_mariposa_auriga",
+   "ficha": "pez_mariposa_auriga",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 4,
+    "oceano": 33
+   },
+   "primera_eclosion": "2026-03-11",
+   "generacion_max": 5,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Dorada?"
+    },
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    }
+   ]
+  },
+  {
+   "id": "pez_mariposa_auriga~xantico",
+   "base": "pez_mariposa_auriga",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-26",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Pez mariposa xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "morena_cebra",
+   "ficha": "morena_cebra",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 1,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 1
+  },
+  {
+   "id": "estrella_azul_linckia",
+   "ficha": "estrella_azul_linckia",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 13,
+    "vivas": 1,
+    "oceano": 12
+   },
+   "primera_eclosion": "2026-03-12",
+   "generacion_max": 2,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Nacarada?"
+    }
+   ]
+  },
+  {
+   "id": "estrella_azul_linckia~axantico",
+   "base": "estrella_azul_linckia",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-09",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Estrella azul axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "estrella_azul_linckia~melanico",
+   "base": "estrella_azul_linckia",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-05-01",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Estrella azul melánica",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "bailarina_espanola",
+   "ficha": "bailarina_espanola",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 3,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-03-11",
+   "generacion_max": 2,
+   "huecos": [
+    {
+     "hueco": true,
+     "gen": 45,
+     "pista": "¿Pastel?"
+    },
+    {
+     "hueco": true,
+     "gen": 46,
+     "pista": "¿Eritrística?"
+    }
+   ]
+  },
+  {
+   "id": "bailarina_espanola~axantico",
+   "base": "bailarina_espanola",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 1,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Bailarina española axántica",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "bailarina_espanola~leucistico",
+   "base": "bailarina_espanola",
+   "tipo": "cria",
+   "tanque": "9",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 1,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-03-29",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Bailarina española leucística",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "acropora",
+   "ficha": "acropora",
+   "tipo": "especie_base",
+   "tanque": "9",
+   "descubierta": false,
+   "pista": "Pasa del metro"
+  },
+  {
+   "id": "disco_symphysodon",
+   "ficha": "disco_symphysodon",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 50,
+    "vivas": 1,
+    "oceano": 49
+   },
+   "primera_eclosion": "2026-03-03",
+   "generacion_max": 5
+  },
+  {
+   "id": "tetra_cardenal",
+   "ficha": "tetra_cardenal",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 73,
+    "vivas": 5,
+    "oceano": 68
+   },
+   "primera_eclosion": "2026-03-04",
+   "generacion_max": 5
+  },
+  {
+   "id": "tetra_cardenal~albino",
+   "base": "tetra_cardenal",
+   "tipo": "cria",
+   "tanque": "2",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 0,
+    "oceano": 5
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Tetra cardenal albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "apistogramma_agassizii",
+   "ficha": "apistogramma_agassizii",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 29,
+    "vivas": 3,
+    "oceano": 26
+   },
+   "primera_eclosion": "2026-03-04",
+   "generacion_max": 4
+  },
+  {
+   "id": "apistogramma_agassizii~albino",
+   "base": "apistogramma_agassizii",
+   "tipo": "cria",
+   "tanque": "2",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 0,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Apistogramma albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 6 eclosiones."
+  },
+  {
+   "id": "pez_hacha_jaspeado",
+   "ficha": "pez_hacha_jaspeado",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 70,
+    "vivas": 5,
+    "oceano": 65
+   },
+   "primera_eclosion": "2026-03-01",
+   "generacion_max": 4
+  },
+  {
+   "id": "pez_hacha_jaspeado~albino",
+   "base": "pez_hacha_jaspeado",
+   "tipo": "cria",
+   "tanque": "2",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-04-04",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Pez hacha jaspeado albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "pez_hoja",
+   "ficha": "pez_hoja",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 37,
+    "vivas": 3,
+    "oceano": 34
+   },
+   "primera_eclosion": "2026-03-02",
+   "generacion_max": 6
+  },
+  {
+   "id": "pez_hoja~leucistico",
+   "base": "pez_hoja",
+   "tipo": "cria",
+   "tanque": "2",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-11",
+   "generacion_max": 5,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Pez hoja leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "rana_de_surinam",
+   "ficha": "rana_de_surinam",
+   "tipo": "especie_base",
+   "tanque": "2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 46,
+    "vivas": 7,
+    "oceano": 39
+   },
+   "primera_eclosion": "2026-03-06",
+   "generacion_max": 4
+  },
+  {
+   "id": "rana_de_surinam~albino",
+   "base": "rana_de_surinam",
+   "tipo": "cria",
+   "tanque": "2",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 4,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Rana de Surinam albina",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "pez_payaso",
+   "ficha": "pez_payaso",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 18,
+    "vivas": 3,
+    "oceano": 15
+   },
+   "primera_eclosion": "2026-03-22",
+   "generacion_max": 4
+  },
+  {
+   "id": "pez_payaso~albino",
+   "base": "pez_payaso",
+   "tipo": "cria",
+   "tanque": "8",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-22",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Pez payaso albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "anemona_burbuja",
+   "ficha": "anemona_burbuja",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "chromis_verde",
+   "ficha": "chromis_verde",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 21,
+    "vivas": 6,
+    "oceano": 15
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 3
+  },
+  {
+   "id": "caballito_de_mar_kuda",
+   "ficha": "caballito_de_mar_kuda",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 21,
+    "vivas": 9,
+    "oceano": 12
+   },
+   "primera_eclosion": "2026-03-19",
+   "generacion_max": 4
+  },
+  {
+   "id": "gamba_limpiadora",
+   "ficha": "gamba_limpiadora",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "galera_mantis_pavo_real",
+   "ficha": "galera_mantis_pavo_real",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "almeja_tridacna",
+   "ficha": "almeja_tridacna",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 25,
+    "vivas": 6,
+    "oceano": 19
+   },
+   "primera_eclosion": "2026-03-22",
+   "generacion_max": 3
+  },
+  {
+   "id": "almeja_tridacna~leucistico",
+   "base": "almeja_tridacna",
+   "tipo": "cria",
+   "tanque": "8",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 0,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-10",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Almeja tridacna leucística",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "coral_cerebro",
+   "ficha": "coral_cerebro",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "zoantidos",
+   "ficha": "zoantidos",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "pez_mandarin",
+   "ficha": "pez_mandarin",
+   "tipo": "especie_base",
+   "tanque": "8",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 23,
+    "vivas": 9,
+    "oceano": 14
+   },
+   "primera_eclosion": "2026-03-21",
+   "generacion_max": 3
+  },
+  {
+   "id": "pez_mandarin~axantico",
+   "base": "pez_mandarin",
+   "tipo": "cria",
+   "tanque": "8",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-06",
+   "generacion_max": 3,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Pez mandarín axántico",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "tiburon_martillo_festoneado",
+   "ficha": "tiburon_martillo_festoneado",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "tiburon_cebra",
+   "ficha": "tiburon_cebra",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": false,
+   "pista": "Pasa del metro"
+  },
+  {
+   "id": "wobbegong_moteado",
+   "ficha": "wobbegong_moteado",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-03-28",
+   "generacion_max": 2
+  },
+  {
+   "id": "wobbegong_moteado~xantico",
+   "base": "wobbegong_moteado",
+   "tipo": "cria",
+   "tanque": "13",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 0,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-16",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "xántico"
+   },
+   "nombre": "Wobbegong xántico",
+   "genoma": {
+    "46": [
+     "xántico",
+     "xántico"
+    ]
+   },
+   "nota": "Recesiva. 3 eclosiones."
+  },
+  {
+   "id": "tiburon_ballena",
+   "ficha": "tiburon_ballena",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": true,
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 3,
+    "vivas": 2,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-01",
+   "generacion_max": 1
+  },
+  {
+   "id": "tiburon_ballena~eritristico",
+   "base": "tiburon_ballena",
+   "tipo": "cria",
+   "tanque": "13",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "eritrístico"
+   },
+   "nombre": "Tiburón ballena eritrístico",
+   "genoma": {
+    "46": [
+     "eritrístico",
+     "eritrístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "pez_sierra_peine",
+   "ficha": "pez_sierra_peine",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "manta_raya_gigante",
+   "ficha": "manta_raya_gigante",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": false,
+   "pista": "Pasa del metro"
+  },
+  {
+   "id": "remora_comun",
+   "ficha": "remora_comun",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 6,
+    "vivas": 3,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-02",
+   "generacion_max": 1
+  },
+  {
+   "id": "remora_comun~eritristico",
+   "base": "remora_comun",
+   "tipo": "cria",
+   "tanque": "13",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 1,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-16",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "eritrístico"
+   },
+   "nombre": "Rémora eritrística",
+   "genoma": {
+    "46": [
+     "eritrístico",
+     "eritrístico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "napoleon",
+   "ficha": "napoleon",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 2,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-03-29",
+   "generacion_max": 1
+  },
+  {
+   "id": "napoleon~melanico",
+   "base": "napoleon",
+   "tipo": "cria",
+   "tanque": "13",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-23",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "melánico"
+   },
+   "nombre": "Napoleón melánico",
+   "genoma": {
+    "46": [
+     "melánico",
+     "melánico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "tortuga_carey",
+   "ficha": "tortuga_carey",
+   "tipo": "especie_base",
+   "tanque": "13",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "rape_abisal_negro",
+   "ficha": "rape_abisal_negro",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 23,
+    "vivas": 5,
+    "oceano": 18
+   },
+   "primera_eclosion": "2026-04-06",
+   "generacion_max": 2
+  },
+  {
+   "id": "rape_abisal_negro~eritristico",
+   "base": "rape_abisal_negro",
+   "tipo": "cria",
+   "tanque": "14",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "eritrístico"
+   },
+   "nombre": "Rape abisal eritrístico",
+   "genoma": {
+    "46": [
+     "eritrístico",
+     "eritrístico"
+    ]
+   },
+   "nota": "Recesiva. 1 eclosión."
+  },
+  {
+   "id": "pez_linterna_punteado",
+   "ficha": "pez_linterna_punteado",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 25,
+    "vivas": 7,
+    "oceano": 18
+   },
+   "primera_eclosion": "2026-04-06",
+   "generacion_max": 2
+  },
+  {
+   "id": "pez_linterna_punteado~leucistico",
+   "base": "pez_linterna_punteado",
+   "tipo": "cria",
+   "tanque": "14",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 2,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Pez linterna leucístico",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "anguila_pelicano",
+   "ficha": "anguila_pelicano",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 2,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-06",
+   "generacion_max": 1
+  },
+  {
+   "id": "anguila_pelicano~leucistico",
+   "base": "anguila_pelicano",
+   "tipo": "cria",
+   "tanque": "14",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 0,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-22",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "leucístico"
+   },
+   "nombre": "Anguila pelícano leucística",
+   "genoma": {
+    "46": [
+     "leucístico",
+     "leucístico"
+    ]
+   },
+   "nota": "Recesiva. 2 eclosiones."
+  },
+  {
+   "id": "calamar_de_cristal",
+   "ficha": "calamar_de_cristal",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "medusa_atolla",
+   "ficha": "medusa_atolla",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 19,
+    "vivas": 4,
+    "oceano": 15
+   },
+   "primera_eclosion": "2026-04-09",
+   "generacion_max": 2
+  },
+  {
+   "id": "sifonoforo_gigante",
+   "ficha": "sifonoforo_gigante",
+   "tipo": "especie_base",
+   "tanque": "14",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "shubunkin",
+   "ficha": "shubunkin",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 12,
+    "vivas": 9,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-10",
+   "generacion_max": 2
+  },
+  {
+   "id": "esterlete",
+   "ficha": "esterlete",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 7,
+    "vivas": 1,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-12",
+   "generacion_max": 1
+  },
+  {
+   "id": "esterlete~albino",
+   "base": "esterlete",
+   "tipo": "cria",
+   "tanque": "5",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 1,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-24",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "albino"
+   },
+   "nombre": "Esterlete albino",
+   "genoma": {
+    "46": [
+     "albino",
+     "albino"
+    ]
+   },
+   "nota": "Recesiva. 5 eclosiones."
+  },
+  {
+   "id": "mejillon_de_rio",
+   "ficha": "mejillon_de_rio",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 13,
+    "vivas": 7,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-13",
+   "generacion_max": 2
+  },
+  {
+   "id": "mejillon_de_rio~axantico",
+   "base": "mejillon_de_rio",
+   "tipo": "cria",
+   "tanque": "5",
+   "descubierta": true,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 0,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-26",
+   "generacion_max": 1,
+   "deriva": {
+    "pigmento": "axántico"
+   },
+   "nombre": "Mejillón de río axántico",
+   "genoma": {
+    "46": [
+     "axántico",
+     "axántico"
+    ]
+   },
+   "nota": "Recesiva. 4 eclosiones."
+  },
+  {
+   "id": "galapago_europeo",
+   "ficha": "galapago_europeo",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "escarabajo_buceador",
+   "ficha": "escarabajo_buceador",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "ninfa_de_libelula",
+   "ficha": "ninfa_de_libelula",
+   "tipo": "especie_base",
+   "tanque": "5",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "bichir_senegal",
+   "ficha": "bichir_senegal",
+   "tipo": "especie_base",
+   "tanque": "21",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "rana_enana_africana",
+   "ficha": "rana_enana_africana",
+   "tipo": "especie_base",
+   "tanque": "21",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 29,
+    "vivas": 5,
+    "oceano": 24
+   },
+   "primera_eclosion": "2026-04-18",
+   "generacion_max": 1
+  },
+  {
+   "id": "anguila_de_pantano",
+   "ficha": "anguila_de_pantano",
+   "tipo": "especie_base",
+   "tanque": "21",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 2,
+    "oceano": 2
+   },
+   "primera_eclosion": "2026-04-20",
+   "generacion_max": 1
+  },
+  {
+   "id": "cangrejo_vampiro",
+   "ficha": "cangrejo_vampiro",
+   "tipo": "especie_base",
+   "tanque": "21",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 21,
+    "vivas": 7,
+    "oceano": 14
+   },
+   "primera_eclosion": "2026-04-22",
+   "generacion_max": 1
+  },
+  {
+   "id": "medusa_inmortal",
+   "ficha": "medusa_inmortal",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "medusa_de_cristal",
+   "ficha": "medusa_de_cristal",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 7,
+    "vivas": 6,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-27",
+   "generacion_max": 1
+  },
+  {
+   "id": "cinturon_de_venus",
+   "ficha": "cinturon_de_venus",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": false,
+   "pista": "Pasa del metro"
+  },
+  {
+   "id": "velero",
+   "ficha": "velero",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "dragon_azul",
+   "ficha": "dragon_azul",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 7,
+    "vivas": 7,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-04-28",
+   "generacion_max": 1
+  },
+  {
+   "id": "caracol_de_cristal",
+   "ficha": "caracol_de_cristal",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "fronima",
+   "ficha": "fronima",
+   "tipo": "especie_base",
+   "tanque": "29",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "galatea_estriada",
+   "ficha": "galatea_estriada",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 7,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-28",
+   "generacion_max": 1
+  },
+  {
+   "id": "hapalogaster",
+   "ficha": "hapalogaster",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "cangrejo_porcelana_manchado",
+   "ficha": "cangrejo_porcelana_manchado",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 8,
+    "vivas": 7,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-04-30",
+   "generacion_max": 1
+  },
+  {
+   "id": "aegla",
+   "ficha": "aegla",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "Mide menos de 5 cm"
+  },
+  {
+   "id": "cangrejo_cajita",
+   "ficha": "cangrejo_cajita",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "cangrejo_arana_japones_gigante",
+   "ficha": "cangrejo_arana_japones_gigante",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 1
+  },
+  {
+   "id": "cangrejo_decorador",
+   "ficha": "cangrejo_decorador",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "cangrejo_rana_ranina",
+   "ficha": "cangrejo_rana_ranina",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "cangrejo_herradura_atlantico",
+   "ficha": "cangrejo_herradura_atlantico",
+   "tipo": "especie_base",
+   "tanque": "F1",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "nutria_marina",
+   "ficha": "nutria_marina",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 1
+  },
+  {
+   "id": "leon_marino_california",
+   "ficha": "leon_marino_california",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "anguila_lobo",
+   "ficha": "anguila_lobo",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "pez_rata",
+   "ficha": "pez_rata",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "pulpo_gigante_pacifico",
+   "ficha": "pulpo_gigante_pacifico",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "Pasa del metro"
+  },
+  {
+   "id": "erizo_morado_californiano",
+   "ficha": "erizo_morado_californiano",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "abulon_rojo",
+   "ficha": "abulon_rojo",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 4,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-02",
+   "generacion_max": 1
+  },
+  {
+   "id": "cangrejo_del_kelp",
+   "ficha": "cangrejo_del_kelp",
+   "tipo": "especie_base",
+   "tanque": "12",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "euglena",
+   "ficha": "euglena",
+   "tipo": "especie_base",
+   "tanque": "F2",
+   "descubierta": false,
+   "pista": "Mide menos de 5 cm"
+  },
+  {
+   "id": "volvox",
+   "ficha": "volvox",
+   "tipo": "especie_base",
+   "tanque": "F2",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "coanoflagelado",
+   "ficha": "coanoflagelado",
+   "tipo": "especie_base",
+   "tanque": "F2",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "esponja_de_agua_dulce",
+   "ficha": "esponja_de_agua_dulce",
+   "tipo": "especie_base",
+   "tanque": "F2",
+   "descubierta": false,
+   "pista": "No es un pez"
+  },
+  {
+   "id": "rotifero",
+   "ficha": "rotifero",
+   "tipo": "especie_base",
+   "tanque": "F2",
+   "descubierta": true,
+   "estrella": false,
+   "contadores": {
+    "eclosiones": 1,
+    "vivas": 1,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-09",
+   "generacion_max": 1
+  },
+  {
+   "id": "mbuna_lira_esmeralda",
+   "base": "mbuna_cebra",
+   "deriva": {
+    "tono": 136,
+    "cola": "cola_lira"
+   },
+   "tanque": "3",
+   "nombre": "Mbuna lira esmeralda",
+   "cientifico": "Maylandia smaragdina",
+   "estrella": true,
+   "contadores": {
+    "eclosiones": 21,
+    "vivas": 5,
+    "oceano": 16
+   },
+   "primera_eclosion": "2026-03-22",
+   "generacion_max": 5,
+   "generaciones_estables": 3,
+   "reconocida": {
+    "generacion": 4,
+    "fecha": "2026-04-16"
+   },
+   "progenitores": [
+    "mbuna_cebra",
+    "labidochromis_amarillo"
+   ],
+   "cruce_origen": {
+    "tipo": "espontáneo",
+    "dia": 27
+   },
+   "genoma": {
+    "41": [
+     "219°",
+     "52°"
+    ],
+    "20": [
+     "lira",
+     "lira"
+    ]
+   },
+   "destacados": [
+    41,
+    20,
+    47,
+    22,
+    46,
+    33
+   ],
+   "notas": "El verde sale de mezclar el azul del mbuna con el amarillo del labidochromis: el tono se queda a medio camino. La cola de lira apareció en la segunda generación y ya no se ha ido.",
+   "numero": 502,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "aulonocara_moteada",
+   "base": "aulonocara",
+   "deriva": {
+    "tono": 312,
+    "patron": "dálmata"
+   },
+   "tanque": "3",
+   "nombre": "Aulonocara moteada",
+   "contadores": {
+    "eclosiones": 7,
+    "vivas": 3,
+    "oceano": 4
+   },
+   "primera_eclosion": "2026-04-24",
+   "generacion_max": 2,
+   "generaciones_estables": 2,
+   "progenitores": [
+    "aulonocara",
+    "livingstoni"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 60
+   },
+   "genoma": {
+    "41": [
+     "223°",
+     "42°"
+    ],
+    "47": [
+     "dálmata",
+     "dálmata"
+    ]
+   },
+   "notas": "Dos generaciones con las manchas del livingstoni sobre un rosa que no tiene ninguno de los dos. Falta una más.",
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "galaxia_violeta",
+   "base": "danio_galaxia",
+   "deriva": {
+    "tono": 286,
+    "sat": 0.62,
+    "luz": 0.5,
+    "cola": "cola_lira"
+   },
+   "tanque": "6",
+   "nombre": "Galaxia violeta",
+   "cientifico": "Celestichthys violaceus",
+   "contadores": {
+    "eclosiones": 33,
+    "vivas": 8,
+    "oceano": 25
+   },
+   "primera_eclosion": "2026-03-25",
+   "generacion_max": 6,
+   "generaciones_estables": 4,
+   "reconocida": {
+    "generacion": 4,
+    "fecha": "2026-04-14"
+   },
+   "progenitores": [
+    "danio_galaxia",
+    "rasbora_mosquito"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 22
+   },
+   "genoma": {
+    "41": [
+     "210°",
+     "11°"
+    ],
+    "20": [
+     "lira",
+     "lira"
+    ]
+   },
+   "destacados": [
+    41,
+    20,
+    47,
+    46,
+    33,
+    22
+   ],
+   "notas": "Banco diminuto de color violeta: el azul del danio y el rojo de la rasbora se encuentran por el lado corto de la rueda. Conserva las perlas del danio.",
+   "numero": 503,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "ember_de_vela",
+   "base": "tetra_ember",
+   "deriva": {
+    "dorsal": "dorsal_vela",
+    "cola": "cola_delta"
+   },
+   "tanque": "6",
+   "nombre": "Ember de vela",
+   "contadores": {
+    "eclosiones": 4,
+    "vivas": 4,
+    "oceano": 0
+   },
+   "primera_eclosion": "2026-05-04",
+   "generacion_max": 3,
+   "generaciones_estables": 1,
+   "progenitores": [
+    "tetra_ember",
+    "arcoiris_ojos_azules"
+   ],
+   "cruce_origen": {
+    "tipo": "espontáneo",
+    "dia": 62
+   },
+   "genoma": {
+    "22": [
+     "vela",
+     "vela"
+    ],
+    "20": [
+     "delta",
+     "delta"
+    ]
+   },
+   "notas": "Primera puesta con vela y cola delta a la vez. A ver si se mantiene.",
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "cirujano_esmeralda",
+   "base": "cirujano_azul",
+   "deriva": {
+    "tono": 137,
+    "patron": "liso"
+   },
+   "tanque": "9",
+   "nombre": "Cirujano esmeralda",
+   "cientifico": "Paracanthurus smaragdus",
+   "contadores": {
+    "eclosiones": 9,
+    "vivas": 3,
+    "oceano": 6
+   },
+   "primera_eclosion": "2026-04-06",
+   "generacion_max": 4,
+   "generaciones_estables": 3,
+   "reconocida": {
+    "generacion": 4,
+    "fecha": "2026-05-05"
+   },
+   "progenitores": [
+    "cirujano_azul",
+    "cirujano_amarillo"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 27
+   },
+   "genoma": {
+    "41": [
+     "221°",
+     "53°"
+    ],
+    "47": [
+     "liso",
+     "liso"
+    ]
+   },
+   "destacados": [
+    41,
+    47,
+    20,
+    22,
+    36,
+    46
+   ],
+   "notas": "Perdió la paleta negra del cirujano azul y se quedó liso, de un verde que no existe en el arrecife. Mantiene el bisturí de la cola.",
+   "numero": 504,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "disco_payaso",
+   "base": "disco_symphysodon",
+   "deriva": {
+    "patron": "rayas verticales",
+    "cola": "cola_redonda",
+    "dorsal": "dorsal_doble"
+   },
+   "tanque": "F3",
+   "nombre": "Disco payaso",
+   "cientifico": "Symphysodon ocellaris",
+   "contadores": {
+    "eclosiones": 12,
+    "vivas": 4,
+    "oceano": 8
+   },
+   "primera_eclosion": "2026-04-15",
+   "generacion_max": 4,
+   "generaciones_estables": 3,
+   "reconocida": {
+    "generacion": 4,
+    "fecha": "2026-05-06"
+   },
+   "progenitores": [
+    "disco_symphysodon",
+    "pez_payaso"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 3
+   },
+   "genoma": {
+    "47": [
+     "rayas verticales",
+     "rayas verticales"
+    ],
+    "20": [
+     "redonda",
+     "redonda"
+    ],
+    "22": [
+     "doble",
+     "doble"
+    ]
+   },
+   "destacados": [
+    47,
+    20,
+    22,
+    41,
+    46,
+    33
+   ],
+   "notas": "Un disco de río con las bandas, la cola y la dorsal de un pez payaso de arrecife. En cualquier otro tanque no se habrían cruzado.",
+   "numero": 505,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "leviatan",
+   "ficha": "leviatan",
+   "tanque": "F3",
+   "nombre": "Leviatán",
+   "cientifico": "Leviathan galacticus",
+   "estrella": true,
+   "legendario": "leviatan",
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-01",
+   "generacion_max": 3,
+   "generaciones_estables": 3,
+   "reconocida": {
+    "generacion": 3,
+    "fecha": "2026-05-01"
+   },
+   "progenitores": [
+    "tiburon_ballena",
+    "pez_linterna_punteado"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 5
+   },
+   "linaje": "leviatan",
+   "rasgos": [
+    "nado de atún",
+    "filtrador",
+    "30 m",
+    "bioluminiscente",
+    "efecto galaxia"
+   ],
+   "notas": "Nació cumpliendo la receta: nada como un atún, filtra, pasa de diez metros y tiene luz propia. Al salir del huevo creció hasta los treinta metros y se le encendió una galaxia en el costado.",
+   "numero": 506,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "gamba_cherry~abanico_ancho",
+   "base": "gamba_cherry",
+   "tipo": "cria",
+   "tanque": "6",
+   "descubierta": true,
+   "deriva": {
+    "forma": {
+     "alelos": {
+      "uropodos": "bogavante_abanico_caudal"
+     }
+    }
+   },
+   "nombre": "Gamba cherry de abanico ancho",
+   "contadores": {
+    "eclosiones": 5,
+    "vivas": 2,
+    "oceano": 3
+   },
+   "primera_eclosion": "2026-04-20",
+   "generacion_max": 3,
+   "progenitores": [
+    "gamba_cherry",
+    "cangrejo_de_rio_enano"
+   ],
+   "cruce_origen": {
+    "tipo": "espontáneo",
+    "dia": 48
+   },
+   "nota": "Abanico caudal del cangrejo de río enano. 5 eclosiones."
+  },
+  {
+   "id": "cangrejo_bambu",
+   "base": "cangrejo_de_rio_enano",
+   "tanque": "6",
+   "deriva": {
+    "forma": {
+     "alelos": {
+      "uropodos": "gamba_abanico_caudal"
+     },
+     "cuerpo_k": [
+      1.2,
+      1.0
+     ]
+    }
+   },
+   "nombre": "Cangrejo bambú",
+   "cientifico": "Cambarellus atyoides",
+   "contadores": {
+    "eclosiones": 14,
+    "vivas": 4,
+    "oceano": 10
+   },
+   "primera_eclosion": "2026-04-08",
+   "generacion_max": 4,
+   "generaciones_estables": 3,
+   "reconocida": {
+    "generacion": 4,
+    "fecha": "2026-05-02"
+   },
+   "progenitores": [
+    "cangrejo_de_rio_enano",
+    "gamba_bambu"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 36
+   },
+   "destacados": [
+    116,
+    4,
+    20,
+    29,
+    41,
+    46
+   ],
+   "notas": "Cuerpo y pinzas de cangrejo de río, pero más largo, y con el abanico caudal fino de la gamba bambú. Es la primera especie nueva del catálogo que se reconoce por la forma y no por el color.",
+   "numero": 507,
+   "tipo": "cria",
+   "descubierta": true
+  },
+  {
+   "id": "galatea_estriada~caparazon_porcelana",
+   "base": "galatea_estriada",
+   "tipo": "cria",
+   "tanque": "F1",
+   "descubierta": true,
+   "deriva": {
+    "forma": {
+     "cuerpo": "cuerpo_cangrejo_porcelana_manchado"
+    }
+   },
+   "nombre": "Galatea de caparazón redondo",
+   "contadores": {
+    "eclosiones": 2,
+    "vivas": 1,
+    "oceano": 1
+   },
+   "primera_eclosion": "2026-05-07",
+   "generacion_max": 2,
+   "progenitores": [
+    "galatea_estriada",
+    "cangrejo_porcelana_manchado"
+   ],
+   "cruce_origen": {
+    "tipo": "forzado",
+    "dia": 9
+   },
+   "nota": "Patas, pinzas y color de galatea sobre el cuerpo del cangrejo de porcelana. 2 eclosiones."
+  }
+ ],
+ "huecos_especies_nuevas": [
+  {
+   "tanque": "1",
+   "pista": "Necesita dos cambios de rasgo clave a la vez"
+  },
+  {
+   "tanque": "1",
+   "pista": "Faltan 2 generaciones estables"
+  },
+  {
+   "tanque": "9",
+   "pista": "Dos especies del arrecife aún no se han cruzado"
+  }
+ ],
+ "linajes": {
+  "tvd": {
+   "titulo": "Linaje del tetra velo dorado",
+   "chips": [
+    "6 generaciones",
+    "37 eclosiones",
+    "3 especies base en el árbol",
+    "2 mutaciones"
+   ],
+   "columnas": [
+    {
+     "g": "G0",
+     "sub": "especies base",
+     "nodos": [
+      {
+       "id": "neon_tetra_paracheirodon",
+       "sub": "Tanque 1 · portador de albino"
+      },
+      {
+       "id": "betta_splendens",
+       "sub": "Tanque 1 · portador de metálico oro"
+      }
+     ]
+    },
+    {
+     "paso": "cruce forzado"
+    },
+    {
+     "g": "G1",
+     "sub": "8 crías, 2 elegidas",
+     "nodos": [
+      {
+       "id": "tvd_g1",
+       "sub": "Cola horquillada; portador de velo"
+      }
+     ]
+    },
+    {
+     "paso": "G1 × G1"
+    },
+    {
+     "g": "G2",
+     "sub": "vuelve el velo, 1 de 4",
+     "nodos": [
+      {
+       "id": "tvd_g2",
+       "sub": "Velo, vela y metálico oro"
+      }
+     ]
+    },
+    {
+     "paso": "mutación del patrón"
+    },
+    {
+     "g": "G3-G5",
+     "sub": "se mantiene estable",
+     "nodos": [
+      {
+       "id": "tvd",
+       "sub": "Especie nueva",
+       "marca": "reconocida en G5"
+      }
+     ]
+    },
+    {
+     "paso": "recesivos, retrocruce y mutación"
+    },
+    {
+     "g": "G6",
+     "sub": "variantes",
+     "nodos": [
+      {
+       "id": "tvd_albina",
+       "sub": "Dos portadoras de albino"
+      },
+      {
+       "id": "tvd_abanico",
+       "sub": "Retrocruce con un guppy"
+      },
+      {
+       "id": "tvd_kohaku",
+       "sub": "Mutación del patrón"
+      }
+     ]
+    }
+   ],
+   "registro": [
+    {
+     "fecha": "2026-03-12",
+     "g": "G1",
+     "tipo": "normal",
+     "texto": "Primera eclosión del cruce Neón × Betta: cola horquillada, portadores de velo."
+    },
+    {
+     "fecha": "2026-03-26",
+     "g": "G2",
+     "tipo": "portadora",
+     "texto": "Al cruzar dos híbridos vuelve el velo en 1 de cada 4 crías; aflora el metálico oro."
+    },
+    {
+     "fecha": "2026-04-02",
+     "g": "G3",
+     "tipo": "mutacion",
+     "texto": "Mutación del patrón: franja lateral → rayas horizontales."
+    },
+    {
+     "fecha": "2026-04-21",
+     "g": "G5",
+     "tipo": "portadora",
+     "texto": "Tres generaciones estables, a dos o más rasgos clave de cualquier especie: especie nueva."
+    },
+    {
+     "fecha": "2026-04-30",
+     "g": "G6",
+     "tipo": "normal",
+     "texto": "Retrocruce con un guppy: cola en abanico (variante, un solo rasgo clave)."
+    },
+    {
+     "fecha": "2026-05-03",
+     "g": "G6",
+     "tipo": "mutacion",
+     "texto": "Primera albina, de dos portadoras. Mutación del patrón: kohaku."
+    }
+   ],
+   "oceano": 33
+  },
+  "leviatan": {
+   "titulo": "Linaje del Leviatán",
+   "chips": [
+    "3 generaciones",
+    "2 eclosiones",
+    "2 especies base en el árbol",
+    "1 receta legendaria"
+   ],
+   "columnas": [
+    {
+     "g": "G0",
+     "sub": "invitadas de Sin reglas",
+     "nodos": [
+      {
+       "id": "tiburon_ballena",
+       "sub": "Tanque 13 · filtrador de 10 m"
+      },
+      {
+       "id": "pez_linterna_punteado",
+       "sub": "Tanque 14 · luz propia"
+      }
+     ]
+    },
+    {
+     "paso": "cruce forzado en Sin reglas; dos generaciones"
+    },
+    {
+     "g": "G3",
+     "sub": "cumple la receta al nacer",
+     "nodos": [
+      {
+       "id": "leviatan",
+       "sub": "Especie nueva",
+       "marca": "legendario ✦"
+      }
+     ]
+    }
+   ],
+   "registro": [
+    {
+     "fecha": "2026-04-17",
+     "g": "G1",
+     "tipo": "normal",
+     "texto": "Tiburón ballena × pez linterna en Sin reglas: crías enormes, filtradoras, sin luz todavía."
+    },
+    {
+     "fecha": "2026-04-26",
+     "g": "G2",
+     "tipo": "portadora",
+     "texto": "Aflora la bioluminiscencia del pez linterna; una cría hereda el nado de atún por mutación."
+    },
+    {
+     "fecha": "2026-05-01",
+     "g": "G3",
+     "tipo": "mutacion",
+     "texto": "Una cría cumple las cuatro condiciones al nacer: ✦ Leviatán. Tamaño 30 m y efecto galaxia."
+    }
+   ],
+   "oceano": 1
+  }
+ },
+ "oceano": {
+  "llegadas": [
+   {
+    "fecha": "2026-05-10",
+    "criatura": "estrella_azul_linckia~melanico",
+    "tanque": "9",
+    "generacion": 1,
+    "n": 1,
+    "motivo": "fin de vida"
+   },
+   {
+    "fecha": "2026-05-10",
+    "criatura": "mejillon_de_rio~axantico",
+    "tanque": "5",
+    "generacion": 1,
+    "n": 2,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-10",
+    "criatura": "caracol_planorbis",
+    "tanque": "6",
+    "generacion": 5,
+    "n": 1,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-09",
+    "criatura": "leviatan",
+    "tanque": "F3",
+    "generacion": 3,
+    "n": 1,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-09",
+    "criatura": "apistogramma_agassizii",
+    "tanque": "2",
+    "generacion": 4,
+    "n": 3,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-09",
+    "criatura": "almeja_tridacna~leucistico",
+    "tanque": "8",
+    "generacion": 2,
+    "n": 1,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-08",
+    "criatura": "estrella_azul_linckia~axantico",
+    "tanque": "9",
+    "generacion": 1,
+    "n": 1,
+    "motivo": "fin de vida"
+   },
+   {
+    "fecha": "2026-05-08",
+    "criatura": "cangrejo_de_rio_enano",
+    "tanque": "6",
+    "generacion": 5,
+    "n": 3,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-07",
+    "criatura": "gamba_cristal_roja~axantico",
+    "tanque": "6",
+    "generacion": 4,
+    "n": 3,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-07",
+    "criatura": "esterlete~albino",
+    "tanque": "5",
+    "generacion": 1,
+    "n": 4,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-06",
+    "criatura": "tetra_ember~leucistico",
+    "tanque": "6",
+    "generacion": 5,
+    "n": 5,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-06",
+    "criatura": "cirujano_esmeralda",
+    "tanque": "9",
+    "generacion": 4,
+    "n": 6,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-06",
+    "criatura": "aulonocara_moteada",
+    "tanque": "3",
+    "generacion": 2,
+    "n": 1,
+    "motivo": "fin de vida"
+   },
+   {
+    "fecha": "2026-05-05",
+    "criatura": "pez_hacha_jaspeado",
+    "tanque": "2",
+    "generacion": 4,
+    "n": 5,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-05",
+    "criatura": "demasoni",
+    "tanque": "3",
+    "generacion": 3,
+    "n": 3,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-04",
+    "criatura": "guppy~delta",
+    "tanque": "1",
+    "generacion": 6,
+    "n": 1,
+    "motivo": "fin de vida"
+   },
+   {
+    "fecha": "2026-05-04",
+    "criatura": "galaxia_violeta",
+    "tanque": "6",
+    "generacion": 6,
+    "n": 1,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-03",
+    "criatura": "cangrejo_de_rio_enano~leucistico",
+    "tanque": "6",
+    "generacion": 4,
+    "n": 2,
+    "motivo": "crías no elegidas"
+   },
+   {
+    "fecha": "2026-05-03",
+    "criatura": "guppy",
+    "tanque": "1",
+    "generacion": 7,
+    "n": 1,
+    "motivo": "crías no elegidas"
+   }
+  ]
+ },
+ "legendarios": {
+  "_nota": "descubierto: la receta se cumplió (criatura = la primera que la cumplió). pistas: índices de las condiciones ya reveladas (lab/js/catalogo_legendarios.js); en la maqueta una condición se revela cuando alguna criatura del catálogo la cumple.",
+  "leviatan": {
+   "descubierto": true,
+   "fecha": "2026-05-01",
+   "criatura": "leviatan",
+   "tanque": "F3",
+   "generacion": 3
+  },
+  "ultranegro": {
+   "pistas": [
+    0,
+    1
+   ]
+  },
+  "faro_rojo": {
+   "pistas": [
+    0,
+    1
+   ]
+  },
+  "troglobio": {
+   "pistas": [
+    0,
+    1
+   ]
+  },
+  "filtrador_colosal": {
+   "pistas": [
+    1
+   ]
+  },
+  "carcinizacion": {
+   "pistas": [
+    0
+   ]
+  },
+  "placenta": {
+   "pistas": [
+    0
+   ]
+  },
+  "propulsion_a_chorro": {
+   "pistas": [
+    0
+   ]
+  },
+  "inmortal": {
+   "pistas": [
+    0
+   ]
+  },
+  "urticante_robado": {
+   "pistas": [
+    1
+   ]
+  }
+ }
+}

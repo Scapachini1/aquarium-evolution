@@ -1,0 +1,1 @@
+export { RECETAS, RECETA, evaluarRecetas as evaluar, aplicarReceta as aplicar, cmDeFenotipo as cmDe, alargamientoDoc as alargamiento, compresionDoc as compresion, contextoReceta, type Receta, type Cambio, type ContextoReceta, type EvaluacionRecetas as Evaluacion, } from "./motor.js";
